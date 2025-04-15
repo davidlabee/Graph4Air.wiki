@@ -15,7 +15,17 @@ This section serves as a curated and annotated bibliography of the most relevant
 ## 🏙 2. GNNs for Spatial or Environmental Applications
 **Purpose:** To find prior work where GNNs are used for tasks like pollution modeling, traffic prediction, or spatial interpolation.
 
-📍*Add papers that use GNNs on spatial or environmental datasets, especially air quality data.*
+GNNs for Air Quality Prediction:
+
+📍[Graph Neural Network Approach to Predict the Effects of Road Capacity Reduction Policies: A Case Study for Paris, France](https://arxiv.org/html/2408.06762v1)
+📍[Uncertainty-aware probabilistic graph neural networks for road-level traffic crash prediction](https://www.sciencedirect.com/science/article/pii/S0001457524003464)
+📍[Effective PM2.5 concentration forecasting based on multiple spatial–temporal GNN for areas without monitoring stations](https://www.sciencedirect.com/science/article/pii/S0957417423015762)
+📍
+📍
+📍
+📍
+📍
+📍
 
 ---
 
