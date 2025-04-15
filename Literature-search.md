@@ -35,11 +35,13 @@ GNNs for Air Quality Prediction:
 📍[Simulating the Air Quality Impact of Prescribed Fires Using Graph Neural Network-Based PM2.5 Forecasts](https://arxiv.org/html/2312.04291v2#S3)
 > They developed a spatio-temporal GNN-based model to forecast **hourly PM2.5 levels** in California and integrated it with prescribed fire simulations to assess air quality impacts, helping identify optimal timing—like March—for conducting prescribed fires.
 
-📍
+📍[Graph Neural Network for Air Quality Prediction: A Case Study in Madrid](https://ieeexplore.ieee.org/abstract/document/10005808)
+> They proposed an Attention Temporal Graph Convolutional Network (combining Attention, GRU, and GCN) for **air quality prediction**, which outperformed baseline models on Madrid's air, weather, and traffic data in terms of accuracy and correlation metrics.
 
-📍
+📍[A Deep Learning Approach Using Graph Neural Networks for Anomaly Detection in Air Quality Data Considering Spatiotemporal Correlations](https://ieeexplore.ieee.org/abstract/document/9877800)
+> They proposed a Context-augmented Graph Autoencoder (Con-GAE) model that detects **anomalies in air quality data** by constructing spatiotemporal graph structures from multivariate and multi-station data, effectively capturing spatial and temporal correlations for improved **abnormal event** detection.
 
-📍
+📍 **SOURCES ON AIR QUALITY WITH MOBILE SENSORS?**
 
 ---
 
