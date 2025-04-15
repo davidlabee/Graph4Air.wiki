@@ -23,11 +23,16 @@ GNNs for Air Quality Prediction:
 
 📍[Effective PM2.5 concentration forecasting based on multiple spatial–temporal GNN for areas without monitoring stations](https://www.sciencedirect.com/science/article/pii/S0957417423015762)
 
+📍[Short-term air pollution prediction using graph convolutional neural networks](https://www.sciencedirect.com/science/article/pii/S0040162524004827#sec3)
+
+📍[Opportunistic Air Quality Monitoring and Forecasting with Expandable Graph Neural Networks](https://arxiv.org/abs/2307.15916)
+
+📍[Simulating the Air Quality Impact of Prescribed Fires Using Graph Neural Network-Based PM2.5 Forecasts](https://arxiv.org/html/2312.04291v2#S3)
+
 📍
+
 📍
-📍
-📍
-📍
+
 📍
 
 ---
