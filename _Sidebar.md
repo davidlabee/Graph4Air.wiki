@@ -8,3 +8,4 @@
   - [[Pieter's Graph Design]]
 - [[Model Architecture]]
 - [[Evaluation & Visualization]]
+- [[Meeting notes]]
