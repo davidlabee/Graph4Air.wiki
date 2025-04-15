@@ -8,8 +8,7 @@
 - **Good for**: Baseline 
 
 Visualisation:
-![image](https://github.com/user-attachments/assets/9625f490-c9ff-4a1d-a445-e1b3ec843524)
-
+![image](https://github.com/user-attachments/assets/48caa17f-e004-463a-bdd9-ba7153a9b57b)
 ---
 
 ## 🔹 2. Feature Similarity Graph
