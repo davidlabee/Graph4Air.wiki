@@ -10,31 +10,6 @@
 Visualisation:
 ![image](https://github.com/user-attachments/assets/9625f490-c9ff-4a1d-a445-e1b3ec843524)
 
-Code:
-'''
-def create_knn_spatial_graph(coords, k=5):
-    nbrs = NearestNeighbors(n_neighbors=k+1, algorithm='ball_tree').fit(coords)
-    distances, indices = nbrs.kneighbors(coords)
-
-    G = nx.Graph()
-    for i, neighbors in enumerate(indices):
-        for j in neighbors[1:]:  # skip self
-            G.add_edge(i, j, weight=np.linalg.norm(coords[i] - coords[j]))
-    return G
-
-knn_graph = create_knn_spatial_graph(coords, k=5)
-
-def plot_graph(gdf, G, title='Graph'):
-    pos = {i: (gdf.loc[i, 'lon'], gdf.loc[i, 'lat']) for i in G.nodes}
-    plt.figure(figsize=(10, 8))
-    nx.draw(G, pos, node_size=10, edge_color='gray', alpha=0.5)
-    plt.title(title)
-    plt.xlabel('Longitude')
-    plt.ylabel('Latitude')
-    plt.show()
-
-plot_graph(gdf, knn_graph, title="KNN Spatial Graph")
-'''
 ---
 
 ## 🔹 2. Feature Similarity Graph
