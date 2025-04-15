@@ -18,6 +18,7 @@ This section serves as a curated and annotated bibliography of the most relevant
 GNNs for Air Quality Prediction:
 
 📍[Graph Neural Network Approach to Predict the Effects of Road Capacity Reduction Policies: A Case Study for Paris, France](https://arxiv.org/html/2408.06762v1)
+> Studies the effects of traffic policies using Road Networks and Graph Neural Networks (GNN) 
 
 📍[Uncertainty-aware probabilistic graph neural networks for road-level traffic crash prediction](https://www.sciencedirect.com/science/article/pii/S0001457524003464)
 
