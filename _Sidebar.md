@@ -9,3 +9,4 @@
 - [[Model Architecture]]
 - [[Evaluation & Visualization]]
 - [[Meeting notes]]
+  - [[Meeting notes week 1]]
