@@ -18,17 +18,22 @@ This section serves as a curated and annotated bibliography of the most relevant
 GNNs for Air Quality Prediction:
 
 📍[Graph Neural Network Approach to Predict the Effects of Road Capacity Reduction Policies: A Case Study for Paris, France](https://arxiv.org/html/2408.06762v1)
-> Studies the effects of traffic policies using Road Networks and Graph Neural Networks (GNN) 
+> They developed a GNN model to quickly **predict traffic volume** changes from policy interventions—like capacity reductions—using simulated data from Paris, offering a faster alternative to traditional traffic simulations, especially effective on major roads.
 
 📍[Uncertainty-aware probabilistic graph neural networks for road-level traffic crash prediction](https://www.sciencedirect.com/science/article/pii/S0001457524003464)
+> They proposed STZITD-GNN, a novel uncertainty-aware graph neural network model that combines statistical Tweedie distributions with GNNs to predict **road-level daily traffic crash risks**—including high, low, and zero-risk cases—more accurately and reliably than existing models.
 
 📍[Effective PM2.5 concentration forecasting based on multiple spatial–temporal GNN for areas without monitoring stations](https://www.sciencedirect.com/science/article/pii/S0957417423015762)
+> They developed a deep learning model combining Graph Neural Networks (GNNs) and Gated Recurrent Units (GRUs) to predict **48-hour PM2.5 levels** in Taiwan, including in areas without monitoring stations.
 
 📍[Short-term air pollution prediction using graph convolutional neural networks](https://www.sciencedirect.com/science/article/pii/S0040162524004827#sec3)
+> They developed and evaluated spatio-temporal graph convolutional models (STGCN-A/B/C) for **short-term air pollution** forecasting, showing that their models—especially STGCN-C—outperform baselines in predicting PM2.5 levels in Delhi and California using multivariate data across different time horizons.
 
 📍[Opportunistic Air Quality Monitoring and Forecasting with Expandable Graph Neural Networks](https://arxiv.org/abs/2307.15916)
+> They proposed an Expandable Graph Attention Network (EGAT) model that adapts to evolving and flexible **air quality** monitoring infrastructures, enabling accurate forecasting even in areas with newly added or sparse data sources.
 
 📍[Simulating the Air Quality Impact of Prescribed Fires Using Graph Neural Network-Based PM2.5 Forecasts](https://arxiv.org/html/2312.04291v2#S3)
+> They developed a spatio-temporal GNN-based model to forecast **hourly PM2.5 levels** in California and integrated it with prescribed fire simulations to assess air quality impacts, helping identify optimal timing—like March—for conducting prescribed fires.
 
 📍
 
