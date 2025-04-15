@@ -1,0 +1,10 @@
+# 📚 Wiki Navigation
+
+- [[Home]]
+- [[Literature Search]]
+- [[Data Exploration]]
+- [[Graph Construction Methods]]
+  - [[David's Graph Design]]
+  - [[Pieter's Graph Design]]
+- [[Model Architecture]]
+- [[Evaluation & Visualization]]
