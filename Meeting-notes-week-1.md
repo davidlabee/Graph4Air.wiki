@@ -14,7 +14,7 @@
 - David and Pieter created a GitHub Wiki for the project.
 - It includes:
   - A short introduction
-  - Literature overview
+  - A section added by Pieter on Literature Overview
   - A section added by David with potential graph structures to be used in the modeling process
 
 ---
