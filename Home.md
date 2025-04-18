@@ -28,10 +28,10 @@ Our focus is on **graph design** rather than neural architecture, meaning we inv
 ## 🗂 Wiki Structure
 This Wiki is divided into the following sections:
 
-- [[Literature Overview]]: Papers and reviews relevant to air pollution modeling with GNNs.
-- **Data Exploration**: Analysis and visualization of the raw data.
-- **Graph Construction Methods**: Separate designs from David and Pieter.
-- **Model Architecture**: Shared neural architectures used with each graph.
-- **Evaluation & Visualization**: Metrics and map outputs from our experiments.
+- [[Literature Overview]] : Papers and reviews relevant to air pollution modeling with GNNs.
+- [[Data Exploration]] : Analysis and visualization of the raw data.
+- [[Graph Construction Methods]] : Separate designs from David and Pieter.
+- [[Model Architecture]] : Shared neural architectures used with each graph.
+- [[Evaluation & Visualization]] : Metrics and map outputs from our experiments.
 
 ---
