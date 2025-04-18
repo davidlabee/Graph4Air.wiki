@@ -1,7 +1,7 @@
 # 📚 Wiki Navigation
 
 - [[Home]]
-- [[Literature Search]]
+- [[Literature Overview]]
 - [[Data Exploration]]
 - [[Graph Construction Methods]]
   - [[David's Graph Design]]
