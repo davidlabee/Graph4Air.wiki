@@ -8,8 +8,8 @@ This section serves as a curated and annotated bibliography of the most relevant
 ## 📖 1. GNN Fundamentals
 **Purpose:** To understand the core architectures and ideas behind Graph Convolutional Networks, Graph Attention Networks, and other foundational models.
 
-📍*Add key GNN papers here (e.g., GCN, GAT, spectral vs. spatial methods).*
-
+📍[A Gentle Introduction to Graph Neural Networks](https://distill.pub/2021/gnn-intro/)
+> This article introduces modern graph neural networks by explaining graph-structured data, highlighting the unique challenges of graph modeling, guiding readers through the development of a GNN from basics to advanced models, and offering a hands-on playground to deepen understanding.
 ---
 
 ## 🏙 2. GNNs for Spatial or Environmental Applications
