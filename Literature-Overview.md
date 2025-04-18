@@ -1,4 +1,4 @@
-# 📚 Literature Search
+# 📚 Literature Overview
 
 ## Overview
 This section serves as a curated and annotated bibliography of the most relevant academic work related to our project. It includes foundational work on Graph Neural Networks (GNNs), graph construction strategies, and applications of GNNs in spatial or environmental data modeling.
