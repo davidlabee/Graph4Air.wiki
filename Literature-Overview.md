@@ -16,7 +16,7 @@ This section serves as a curated and annotated bibliography of the most relevant
 **Purpose:** To find prior work where GNNs are used for tasks like pollution modeling, traffic prediction, or spatial interpolation.
 
 📍[Graph-based machine learning for high-resolution assessment of pedestrian-weighted exposure to air pollution](https://doi.org/10.1016/j.resenv.2025.100219)
-> They developed a graph-based machine learning framework to estimate pedestrian-specific PM2.5 exposure in New York City by combining vehicle-sensed pollution data with high-resolution pedestrian activity estimates, revealing overlooked high-risk zones and offering new insights for pedestrian-centered urban air quality management.
+> They developed a graph-based machine learning framework to estimate **pedestrian-specific PM2.5 exposure** in New York City by combining **vehicle-sensed pollution data** with high-resolution pedestrian activity estimates, revealing overlooked high-risk zones and offering new insights for pedestrian-centered urban air quality management.
 
 📍[Graph Neural Network Approach to Predict the Effects of Road Capacity Reduction Policies: A Case Study for Paris, France](https://arxiv.org/html/2408.06762v1)
 > They developed a GNN model to quickly **predict traffic volume** changes from policy interventions—like capacity reductions—using simulated data from Paris, offering a faster alternative to traditional traffic simulations, especially effective on major roads.
