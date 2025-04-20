@@ -49,32 +49,18 @@ This section serves as a curated and annotated bibliography of the most relevant
 ## 🧩 3. Graph Construction Techniques
 **Purpose:** To explore strategies for building graphs from structured/unstructured data (e.g., k-NN, thresholded distances, spatial proximity, semantic similarity).
 
+📍 [Graph construction on complex spatiotemporal data for enhancing machine learning performance](https://link.springer.com/article/10.1007/s41060-023-00452-2)
+
+Performs an in-depth analysis of several methods for constructing graphs from a set of sensors attributed with spatial information, emphasizing the importance of appropriate graph construction in enhancing machine learning performance on spatiotemporal data. ￼
+
+📍 [Efficient K-Nearest Neighbor Graph Construction for Generic Similarity Measures](https://www.cs.princeton.edu/cass/papers/www11.pdf)
+
+Presents NN-Descent, a simple yet efficient algorithm for approximate k-NN graph construction with arbitrary similarity measures, suitable for large-scale applications.
+
+📍 [Construction and Inference Method of Semantic-Driven, Spatio-Temporal Knowledge Graphs](https://www.mdpi.com/2220-9964/13/9/327)
+
+Proposes a method that combines qualitative descriptions with quantitative distances to improve the accuracy of geospatial queries, enhancing the expressiveness and adaptability of traditional quantitative queries.
+
 📍*Add literature describing how graphs are constructed from raw geospatial or road-level data.*
 
 ---
-
-## 🧪 4. Tools & Frameworks
-**Purpose:** To identify helpful libraries and toolkits for building and experimenting with graph-based models.
-
-📍*Mention relevant Python libraries or GIS tools here (e.g., PyG, DGL, OSMnx).*
-
----
-
-## 👨‍🔬 5. David's Reading Contributions
-**Focus:** Literature supporting the graph construction approach that David will explore.
-
-📍*Add 2–4 relevant papers with brief summaries.*
-
----
-
-## 👨‍🔬 6. Pieter's Reading Contributions
-**Focus:** Literature supporting Pieter’s graph construction method.
-
-📍*Add 2–4 relevant papers with brief summaries.*
-
----
-
-## ✅ To Do
-- [ ] David: Add graph construction papers relevant to your method.
-- [ ] Pieter: Do the same.
-- [ ] Both: Review each other's papers for inspiration and coverage.
