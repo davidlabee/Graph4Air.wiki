@@ -1,4 +1,4 @@
-# 🗓️ Meeting Notes – 21 April 2025, 9:00
+# 🗓️ Meeting Notes – 22 April 2025, 9:00
 
 ## 👥 Attendees
 - David  
