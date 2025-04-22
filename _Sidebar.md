@@ -10,3 +10,4 @@
 - [[Evaluation & Visualization]]
 - [[Meeting notes]]
   - [[Meeting notes week 1]]
+  - [[Meeting notes week 2]]
