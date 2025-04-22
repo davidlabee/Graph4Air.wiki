@@ -40,21 +40,26 @@
   - Balancing between preserving spatial locality and introducing functionally meaningful global edges.
   - Risk of graph densification and over-smoothing.
 
-## 📌 Overall discussion points
+## 📌 Overall discussion points (feedback from Zhendong)
 - Discuss why not use intersections as nodes and back this up with scientific literature. 
 - Give the presentation more as challenges which there are and how we can tackle them with this research
+- For Pieter: A Multi-resolution GNN should have the output on the 50m segments for comparison with other methods
 - For David: think theoretically about your suggestion and also look which similarity measure you are gonna use.
-- Look at. a good baseline model. Zhendong has 2 models (linear model and random forest) to compare the GCN/ GAT models. Also look at a baseline graph model. 
+- Look at a good baseline model. Zhendong has 2 models (**linear model** and **random forest**) to compare the GCN/GAT models. Also find a way to compare with the **landuse Regression model**. Also look at a **baseline graph model** that you create yourself.
 
 ---
 
 ## 📅 Next Steps
 
-- **Both** look at the intersections as nodes and how they could work. 
-- **Pieter** Start experimenting with building the graph. 
-- **David** Start experimenting with building the graph and also to experiment with different similarity metrics and thresholds for graph augmentation.
-- **Zhendong** share some related papers
+- **Both** Look at the intersections as nodes and how they could work
+- **Both** Update presentations to include feedback
+- **Pieter** Start experimenting with building the graph
+- **Pieter** Write a mail to Jules to request aggregation of features
+- **David** Start experimenting with building the graph
+- **David** Experiment with different similarity metrics and thresholds for graph augmentation
+- **Zhendong** share the related papers which you mentioned in the meeting
+- **Zhendong** Find a moment for the next meeting
 
 **Next Meeting:**  
-Will still be discussed
+NO DATE YET, will have to be determined
 
