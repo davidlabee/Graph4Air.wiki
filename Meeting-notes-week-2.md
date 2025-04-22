@@ -19,7 +19,6 @@
   - Construct graphs at multiple scales (25m, 50m, 100m, 200m, etc.)
   - Compare GCN and GAT across resolutions.
   - Propose hierarchical or parallel multi-resolution models.
-- **Evaluation Metrics**: RMSE, MAE, attention spread, message smoothing.
 - **Expected Contribution**:
   - First mobile-sensor study using multi-scale GNNs for air quality.
   - Performance benchmark across resolutions.
