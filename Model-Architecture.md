@@ -1,4 +1,4 @@
-### Step 0: Thinking about the general GNN workflow
+### 🔍 Step 0: Thinking about the general GNN workflow
 
 1. Train model on 80% nodes (train_mask).
     * Why? To learn meaningful patterns in data.
@@ -76,7 +76,7 @@ The goal is to compare whether GAT better captures complex spatial patterns in N
 
 ***
 
-### 🗺️ Step 6: Visualizing Predictions and Errors
+### 🧪 Step 6: Visualizing Predictions and Errors
 
 Finally, we generate **geospatial visualizations**:
 
