@@ -52,7 +52,7 @@
 - **Key Ideas**:
   - **Square-grid aggregation**: group segments into grid cells as nodes. Pieter will elaborate further. 
 
-Pieter please add to this
+Pieter please add to this above about what you discussed with Jules
  
   - **Multi-graph approach**: build separate graphs by functional categories (e.g., residential vs. highways). Suggested by Zhendong as faster to implement.
 - **Challenges**:
@@ -67,6 +67,6 @@ Pieter please add to this
 - **Pieter** 
 - **Group** to:
   - Define final evaluation methodology (cross-validation vs. holdout vs. early stopping). 
-  = Look into using multiple graphs. So a graph for residential areas, highways etc.    
+  - Look into using multiple graphs. So a graph for residential areas, highways etc.    
 
 **Next Meeting:**  
