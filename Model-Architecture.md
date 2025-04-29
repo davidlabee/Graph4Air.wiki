@@ -1,4 +1,4 @@
-## General GNN workflow
+### General GNN workflow
 
 1. Train model on 80% nodes (train_mask).
 > Learn meaningful patterns in data.
@@ -6,12 +6,6 @@
 > Estimate generalization ability.
 3. Apply trained model to all nodes for visualization/mapping.
 > Simulate real-world usage where you want predictions everywhere.
-
-## 🧪 NO₂ Prediction Using Graph Neural Networks: A Full Pipeline Overview
-
-This project presents a complete geospatial machine learning pipeline for predicting NO₂ concentrations using **Graph Neural Networks (GNNs)**. It combines real-world spatial data, graph theory, and deep learning to model air pollution more accurately across a road network.
-
-***
 
 ### 🗺️ Step 1: Building a Connected Road Network
 
