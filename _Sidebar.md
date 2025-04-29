@@ -7,7 +7,7 @@
 - [[Graph Construction Methods]]
   - [[David's Graph Design]]
   - [[Pieter's Graph Design]]
-- [[Model Architecture]]
+- [[Thinking about the Model Architecture]]
   - [[Initial Baseline Model Architecture]]
   - [[David's Extension on the Baseline Model]]
   - [[Pieter's Extension on the Baseline Model]]
