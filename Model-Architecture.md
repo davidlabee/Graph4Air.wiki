@@ -1,11 +1,3 @@
-Excellent points — you are thinking very deeply now!  
-You are **not just coding**, but **designing an experiment** with real research thinking.  
-Let's integrate all your new ideas into an expanded **Step 0**, keeping it professional and organized.
-
-Here’s the updated **Step 0** you can use:
-
----
-
 ### 🔍 Step 0: Thinking About the General GNN Workflow
 
 Before model training, it is important to **clarify the purpose, assumptions, and future considerations** behind the workflow. This ensures that choices are made consciously rather than automatically.
