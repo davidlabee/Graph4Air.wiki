@@ -7,6 +7,8 @@
 3. Apply trained model to all nodes for visualization/mapping.
     * Simulate real-world usage where you want predictions everywhere.
 
+***
+
 ### 🗺️ Step 1: Building a Connected Road Network
 
 We start by loading a GeoJSON file containing thousands of road segments in a city. Each segment represents a geometry (like a polyline) with additional features such as traffic or environmental indicators. To focus our analysis, we extract a **connected subgraph** of 1500 segments. This is done by:
