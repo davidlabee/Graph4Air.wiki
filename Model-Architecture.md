@@ -44,7 +44,7 @@ Before model training, it is important to **clarify the purpose, assumptions, an
 
 ### 🗺️ Step 1: Building a Connected Road Network
 
-We start by loading a GeoJSON file containing thousands of road segments in a city. Each segment represents a geometry (like a polyline) with additional features such as traffic or environmental indicators. To focus our analysis, we extract a **connected subgraph** of 1500 segments. This is done by:
+Now that we have thought about some potential challenges we can start working on the model. We start by loading a GeoJSON file containing thousands of road segments in a city. Each segment represents a geometry (like a polyline) with additional features such as traffic or environmental indicators. To focus our analysis, we extract a **connected subgraph** of 1500 segments. This is done by:
 
 - Selecting a road segment from the middle of the dataset,
 - Expanding outward by including segments that **physically touch** the current area,
