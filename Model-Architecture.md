@@ -2,7 +2,7 @@
 
 Before model training, it is important to **clarify the purpose, assumptions, and future considerations** behind the workflow. This ensures that choices are made consciously rather than automatically.
 
-#### 📌 Core Workflow:
+#### 📌 Initial idea for Core Workflow:
 
 - **Train the model on 80% of nodes (`train_mask`)**  
   ➤ *Why?* To allow the GNN to learn meaningful patterns from a subset of the graph structure.
