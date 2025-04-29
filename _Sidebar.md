@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Literature Overview]]
+  - [[Davids Graph literature]]
 - [[Data Exploration]]
 - [[Graph Construction Methods]]
   - [[David's Graph Design]]
