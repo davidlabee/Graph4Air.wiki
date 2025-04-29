@@ -1,5 +1,12 @@
 Before model training, it is important to clarify the purpose, assumptions, and future considerations behind the workflow. This ensures that choices are made consciously rather than automatically.
 
+#### 📌 Goal
+
+- **What exactly is the goal?**
+  - *Is it interpolation across known road segments?* (predicting better values across an already covered network)  
+  - *Or is it true extrapolation to unseen segments?* (generalizing to entirely new areas not present in the training graph)  
+  ➤ If the goal is extrapolation, further experiments with held-out graph partitions or new cities would be needed (**future work**).
+
 #### 📌 Initial idea for Core Workflow:
 For both a Graph Convolutional Network (GCN) and a Graph Attention Network (GAT); 
 
@@ -13,11 +20,6 @@ For both a Graph Convolutional Network (GCN) and a Graph Attention Network (GAT)
   ➤ *Why?* In real-world deployment, predictions are needed for every node such that interpretable spatial maps can be produced.
 
 #### 📌 Higher-Level Questions to Consider:
-
-- **What exactly is the goal?**
-  - *Is it interpolation across known road segments?* (predicting better values across an already covered network)  
-  - *Or is it true extrapolation to unseen segments?* (generalizing to entirely new areas not present in the training graph)  
-  ➤ If the goal is extrapolation, further experiments with held-out graph partitions or new cities would be needed (**future work**).
 
 - **Why might attention (GAT) be beneficial in this context?**
   - Road segments likely differ in importance (e.g., a major highway vs a side street).
