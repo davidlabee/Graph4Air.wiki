@@ -19,7 +19,7 @@ Before model training, it is important to **clarify the purpose, assumptions, an
   ➤ *Why?* To estimate how well the model generalizes to unseen parts of the graph, preventing overfitting.
 
 - **Apply the trained model to all nodes for visualization/mapping**  
-  ➤ *Why?* In real-world deployment, predictions are needed for every node — both for operational use and for producing interpretable spatial maps.
+  ➤ *Why?* In real-world deployment, predictions are needed for every node such that interpretable spatial maps can be produced.
 
 #### 📌 Higher-Level Questions to Consider:
 
