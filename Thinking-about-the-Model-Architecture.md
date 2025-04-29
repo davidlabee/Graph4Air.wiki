@@ -1,8 +1,6 @@
 Before model training, it is important to clarify the purpose, assumptions, and future considerations behind the workflow. This ensures that choices are made consciously rather than automatically.
 
-#### 📌 Goal
-
-- **What exactly is the goal?**
+#### 📌 **What exactly is the goal?**
   - *Is it interpolation across known road segments?* (predicting better values across an already covered network)  
   - *Or is it true extrapolation to unseen segments?* (generalizing to entirely new areas not present in the training graph)  
   ➤ If the goal is extrapolation, further experiments with held-out graph partitions or new cities would be needed (**future work**).
