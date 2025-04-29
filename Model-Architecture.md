@@ -17,7 +17,7 @@ We start by loading a GeoJSON file containing thousands of road segments in a ci
 - Expanding outward by including segments that **physically touch** the current area,
 - Stopping when we’ve gathered 1500 connected segments.
 
-This gives us a **realistic, spatially coherent area** of the city where road segments are meaningfully connected.
+This gives us a smaller area of the city where road segments are still meaningfully connected.
 
 ***
 
