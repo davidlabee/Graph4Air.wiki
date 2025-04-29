@@ -1,4 +1,4 @@
-### General GNN workflow
+### Step 0: Thinking about the general GNN workflow
 
 1. Train model on 80% nodes (train_mask).
     * Why? To learn meaningful patterns in data.
