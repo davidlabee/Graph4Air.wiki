@@ -1,6 +1,6 @@
 ### 🔍 Step 0: Thinking About the General GNN Workflow
 
-Before model training, it is important to **clarify the purpose, assumptions, and future considerations** behind the workflow. This ensures that choices are made consciously rather than automatically.
+Before model training, it is important to clarify the purpose, assumptions, and future considerations behind the workflow. This ensures that choices are made consciously rather than automatically.
 
 #### 📌 Initial idea for Core Workflow:
 
@@ -22,14 +22,14 @@ Before model training, it is important to **clarify the purpose, assumptions, an
 
 - **Why might attention (GAT) be beneficial in this context?**
   - Road segments likely differ in importance (e.g., a major highway vs a side street).
-  - **Attention** allows the model to **learn which neighbors matter more** for each node’s NO₂ prediction, rather than treating all neighbors equally (as GCN does).
+  - Attention allows the model to learn which neighbors matter more for each node’s NO₂ prediction, rather than treating all neighbors equally (as GCN does).
 
 - **Why do we even need a held-out test set?**
   - Since GNNs propagate information across the graph, simply measuring training loss could be misleading.
-  - A test set ensures an **unbiased** evaluation of true generalization performance.
+  - A test set ensures an unbiased evaluation of true generalization performance.
 
 - **Do we prioritize smooth, visually realistic maps over pure raw accuracy?**
-  - In environmental applications, **smoothness** and **realistic spatial transitions** are often just as important as minimizing numeric errors.
+  - In environmental applications, smoothness could be just as important as minimizing numeric errors.
   - **Future work** could include metrics beyond MSE/R² (e.g., spatial continuity measures).
 
 - **Why not use cross-validation across segments?**
@@ -44,10 +44,10 @@ Before model training, it is important to **clarify the purpose, assumptions, an
 
 ### 🗺️ Step 1: Building a Connected Road Network
 
-Now that we have thought about some potential challenges we can start working on the model. We start by loading a GeoJSON file containing thousands of road segments in a city. Each segment represents a geometry (like a polyline) with additional features such as traffic or environmental indicators. For our first implementation we focus our analysis, we extract a **connected subgraph** of 1500 segments. This is done by:
+Now that we have thought about some potential challenges we can start working on the model. We start by loading a GeoJSON file containing thousands of road segments in a city. Each segment represents a geometry (like a polyline) with additional features such as traffic or environmental indicators. For our first implementation we focus our analysis, we extract a connected subgraph of 1500 segments. This is done by:
 
 - Selecting a road segment from the middle of the dataset,
-- Expanding outward by including segments that **physically touch** the current area,
+- Expanding outward by including segments that physically touch the current area,
 - Stopping when we’ve gathered 1500 connected segments.
 
 This gives us a smaller area of the city where road segments are still meaningfully connected. Later we will focus on expanding our model to the entire dataset(**future work**).
@@ -69,7 +69,7 @@ We prepare our input features:
 Next, we turn the road network into a graph suitable for training GNNs:
 
 - **Nodes**: each road segment,
-- **Edges**: created between segments that **touch** each other,
+- **Edges**: created between segments that touch each other,
 - **Node Features**: scaled attributes like traffic,
 - **Target**: NO₂ level for each segment.
 
@@ -93,7 +93,7 @@ We define and train a **Graph Convolutional Network (GCN)**:
   - Scatter plot of predicted vs. actual NO₂ levels,
   - Spatial maps of predicted NO₂ levels across the network.
 
-Importantly, **after evaluation**, we apply the model to **all nodes**, not just test nodes. (Even though evaluation metrics only use test data.)
+Importantly, after evaluation, we apply the model to all nodes, not just test nodes. (Even though evaluation metrics only use test data.)
 
 ***
 
@@ -113,8 +113,8 @@ The goal is to compare whether GAT better captures complex spatial patterns in N
 
 Finally, we generate **geospatial visualizations**:
 
-* Maps of **actual vs predicted NO₂** values across the road network,
-* **Error maps** using a diverging color scale (red = overprediction, blue = underprediction),
-* These maps offer a powerful way to **interpret model quality spatially** and identify hotspots
+* Maps of actual vs predicted NO₂ values across the road network,
+* Error maps using a diverging color scale (red = overprediction, blue = underprediction),
+* These maps offer a powerful way to interpret model quality spatially and identify hotspots
 
 ***
