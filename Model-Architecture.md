@@ -23,7 +23,7 @@ This gives us a smaller area of the city where road segments are still meaningfu
 
 ### ⚙️ Step 2: Feature Scaling and Distribution Checks
 
-Once we’ve defined our study area, we prepare our input features:
+We prepare our input features:
 
 - Standardize the feature values using `StandardScaler` to ensure zero mean and unit variance,
 - Plot histograms of the scaled features and the target variable (NO₂),
@@ -37,7 +37,7 @@ Next, we turn the road network into a graph suitable for training GNNs:
 
 - **Nodes**: each road segment,
 - **Edges**: created between segments that **touch** each other,
-- **Node Features**: scaled attributes like traffic or sensor readings,
+- **Node Features**: scaled attributes like traffic,
 - **Target**: NO₂ level for each segment.
 
 We convert everything into PyTorch Geometric’s `Data` format and create a **train-test split** at the node level:
