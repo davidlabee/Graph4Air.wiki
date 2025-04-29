@@ -18,7 +18,7 @@ Before model training, it is important to **clarify the purpose, assumptions, an
 - **What exactly is the goal?**
   - *Is it interpolation across known road segments?* (predicting better values across an already covered network)  
   - *Or is it true extrapolation to unseen segments?* (generalizing to entirely new areas not present in the training graph)  
-  ➤ If the goal is extrapolation, further experiments with held-out graph partitions or new cities would be needed (future work).
+  ➤ If the goal is extrapolation, further experiments with held-out graph partitions or new cities would be needed (**future work**).
 
 - **Why might attention (GAT) be beneficial in this context?**
   - Road segments likely differ in importance (e.g., a major highway vs a side street).
@@ -30,7 +30,7 @@ Before model training, it is important to **clarify the purpose, assumptions, an
 
 - **Do we prioritize smooth, visually realistic maps over pure raw accuracy?**
   - In environmental applications, **smoothness** and **realistic spatial transitions** are often just as important as minimizing numeric errors.
-  - Future work could include metrics beyond MSE/R² (e.g., spatial continuity measures).
+  - **Future work** could include metrics beyond MSE/R² (e.g., spatial continuity measures).
 
 - **Why not use cross-validation across segments?**
   - Cross-validation would improve robustness by reducing dependency on a single train-test split.
@@ -44,13 +44,13 @@ Before model training, it is important to **clarify the purpose, assumptions, an
 
 ### 🗺️ Step 1: Building a Connected Road Network
 
-Now that we have thought about some potential challenges we can start working on the model. We start by loading a GeoJSON file containing thousands of road segments in a city. Each segment represents a geometry (like a polyline) with additional features such as traffic or environmental indicators. To focus our analysis, we extract a **connected subgraph** of 1500 segments. This is done by:
+Now that we have thought about some potential challenges we can start working on the model. We start by loading a GeoJSON file containing thousands of road segments in a city. Each segment represents a geometry (like a polyline) with additional features such as traffic or environmental indicators. For our first implementation we focus our analysis, we extract a **connected subgraph** of 1500 segments. This is done by:
 
 - Selecting a road segment from the middle of the dataset,
 - Expanding outward by including segments that **physically touch** the current area,
 - Stopping when we’ve gathered 1500 connected segments.
 
-This gives us a smaller area of the city where road segments are still meaningfully connected.
+This gives us a smaller area of the city where road segments are still meaningfully connected. Later we will focus on expanding our model to the entire dataset(**future work**).
 
 ***
 
