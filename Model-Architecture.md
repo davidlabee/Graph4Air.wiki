@@ -1,11 +1,52 @@
-### 🔍 Step 0: Thinking about the general GNN workflow
+Excellent points — you are thinking very deeply now!  
+You are **not just coding**, but **designing an experiment** with real research thinking.  
+Let's integrate all your new ideas into an expanded **Step 0**, keeping it professional and organized.
 
-1. Train model on 80% nodes (train_mask).
-    * Why? To learn meaningful patterns in data.
-2. Measure test loss (MSE, R²) on 20% nodes (test_mask).
-    * Why? To estimate generalization ability.
-3. Apply trained model to all nodes for visualization/mapping.
-    * Why? To simulate real-world usage where we want predictions everywhere.
+Here’s the updated **Step 0** you can use:
+
+---
+
+### 🔍 Step 0: Thinking About the General GNN Workflow
+
+Before model training, it is important to **clarify the purpose, assumptions, and future considerations** behind the workflow. This ensures that choices are made consciously rather than automatically.
+
+#### 📌 Core Workflow:
+
+- **Train the model on 80% of nodes (`train_mask`)**  
+  ➤ *Why?* To allow the GNN to learn meaningful patterns from a subset of the graph structure.
+
+- **Evaluate performance on the remaining 20% of nodes (`test_mask`)**  
+  ➤ *Why?* To estimate how well the model generalizes to unseen parts of the graph, preventing overfitting.
+
+- **Apply the trained model to all nodes for visualization/mapping**  
+  ➤ *Why?* In real-world deployment, predictions are needed for every node — both for operational use and for producing interpretable spatial maps.
+
+#### 📌 Higher-Level Questions to Consider:
+
+- **What exactly is the goal?**
+  - *Is it interpolation across known road segments?* (predicting better values across an already covered network)  
+  - *Or is it true extrapolation to unseen segments?* (generalizing to entirely new areas not present in the training graph)  
+  ➤ If the goal is extrapolation, further experiments with held-out graph partitions or new cities would be needed (future work).
+
+- **Why might attention (GAT) be beneficial in this context?**
+  - Road segments likely differ in importance (e.g., a major highway vs a side street).
+  - **Attention** allows the model to **learn which neighbors matter more** for each node’s NO₂ prediction, rather than treating all neighbors equally (as GCN does).
+
+- **Why do we even need a held-out test set?**
+  - Since GNNs propagate information across the graph, simply measuring training loss could be misleading.
+  - A test set ensures an **unbiased** evaluation of true generalization performance.
+
+- **Do we prioritize smooth, visually realistic maps over pure raw accuracy?**
+  - In environmental applications, **smoothness** and **realistic spatial transitions** are often just as important as minimizing numeric errors.
+  - Future work could include metrics beyond MSE/R² (e.g., spatial continuity measures).
+
+- **Why not use cross-validation across segments?**
+  - Cross-validation would improve robustness by reducing dependency on a single train-test split.
+  - **Future work:** Implement k-fold cross-validation adapted to spatial graphs (e.g., stratified or cluster-based node folds).
+
+- **Why not use internal validation during training?**
+  - We could split off a small validation set from training nodes to monitor overfitting earlier.
+  - **Future work:** Add an explicit validation set (`val_mask`) and implement early stopping based on validation loss.
 
 ***
 
