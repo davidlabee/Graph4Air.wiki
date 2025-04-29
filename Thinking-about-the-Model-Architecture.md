@@ -1,4 +1,4 @@
-### Thinking About the GNN Model Architecture
+### Thinking about the GNN Model Architecture
 
 Before model training, it is important to clarify the purpose, assumptions, and future considerations behind the workflow. This ensures that choices are made consciously rather than automatically.
 
