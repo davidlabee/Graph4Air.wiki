@@ -1,11 +1,11 @@
 ### General GNN workflow
 
 1. Train model on 80% nodes (train_mask).
-    * Learn meaningful patterns in data.
+    * Why? To learn meaningful patterns in data.
 2. Measure test loss (MSE, R²) on 20% nodes (test_mask).
-    * Estimate generalization ability.
+    * Why? To estimate generalization ability.
 3. Apply trained model to all nodes for visualization/mapping.
-    * Simulate real-world usage where you want predictions everywhere.
+    * Why? To simulate real-world usage where we want predictions everywhere.
 
 ***
 
