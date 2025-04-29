@@ -39,20 +39,18 @@
 - **Summary**:  
   - Debated how to best split data for training and evaluation.
 - **Key Insights**:
-  - Traditional random splits may not be ideal.  
+  - Traditional random splits may or may not be ideal.  
   - Our goal is **interpolation** across known road segments, not predicting truly unseen segments.
 - **Challenges**:
   - Decide if a held-out test set is necessary.  
   - Alternatives: cross-validation over segments, internal validation (early stopping), etc.  
   - Emphasize achieving smooth, accurate visual maps over raw accuracy.
 
-### 📌 Additional Topic – Graph Construction Alternatives
+### 📌 Additional Topic – Graph Aggregation Alternatives
 - **Summary**:  
   - Jules and Pieter met earlier to discuss **alternative node aggregation methods**.
 - **Key Ideas**:
-  - **Square-grid aggregation**: group segments into grid cells as nodes. Pieter will elaborate further. 
-
-Pieter please add to this above about what you discussed with Jules
+  - **Square-grid aggregation**: group segments into grid cells as nodes. This could function as a layer of nodes that captures patterns only observed at  a course level. Later this grid layer and the 50m segment layer could be combined in an hierarchical GNN model that captures both low and high resolution patterns.
  
   - **Multi-graph approach**: build separate graphs by functional categories (e.g., residential vs. highways). Suggested by Zhendong as faster to implement.
 - **Challenges**:
@@ -64,9 +62,9 @@ Pieter please add to this above about what you discussed with Jules
 ## 📅 Next Steps
 
 - **David** to benchmark and finalize the best augmentation strategy and test it on the whole city (Sparse Multi-Modal Agreement).  
-- **Pieter** 
+- **Pieter**  
 - **Group** to:
-  - Define final evaluation methodology (cross-validation vs. holdout vs. early stopping). 
+  - Define final evaluation methodology (Basic holdout vs. cross-validation)(with or without early stopping?). 
   - Look into using multiple graphs. So a graph for residential areas, highways etc.    
 
 **Next Meeting:**  
