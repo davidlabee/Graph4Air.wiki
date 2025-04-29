@@ -60,7 +60,7 @@ We define and train a **Graph Convolutional Network (GCN)**:
   - Scatter plot of predicted vs. actual NO₂ levels,
   - Spatial maps of predicted NO₂ levels across the network.
 
-Importantly, **after evaluation**, we apply the model to **all nodes**, not just test nodes. This is standard practice when generating **real-world predictions and spatial visualizations** — even though evaluation metrics only use test data.
+Importantly, **after evaluation**, we apply the model to **all nodes**, not just test nodes. (Even though evaluation metrics only use test data.)
 
 ***
 
