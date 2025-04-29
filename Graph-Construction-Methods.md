@@ -1,5 +1,3 @@
-# 🧠 Expanded Graph Construction Strategies
-
 ## 🔹 1. K-Nearest Neighbors (KNN) – Baseline Spatial Graph
 - **Nodes**: 50-meter road segments  
 - **Edges**: Connect each node to its *k* geographically nearest neighbors (e.g., using POINT_X and POINT_Y)  
