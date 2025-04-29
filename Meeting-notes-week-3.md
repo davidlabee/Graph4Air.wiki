@@ -62,10 +62,11 @@
 ## 📅 Next Steps
 
 - **David** to benchmark and finalize the best augmentation strategy and test it on the whole city (Sparse Multi-Modal Agreement).  
-- **Pieter**  
+- **Pieter** to merge the current 50m segments into 100m and 200m segments (possibly adding segment length as a feature if segment length varies a lot)
 - **Group** to:
+  - Describe baseline model in the wiki while adressing the challenges and motivating choices.
   - Define final evaluation methodology (Basic holdout vs. cross-validation)(with or without early stopping?). 
-  - Look into using multiple graphs. So a graph for residential areas, highways etc.    
+  - Look into using multiple graphs. So a graph for residential areas, highways etc.  
 
 **Next Meeting:**  
 6 may 2025, 14:30
