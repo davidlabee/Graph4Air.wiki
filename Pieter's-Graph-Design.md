@@ -87,3 +87,21 @@ This means some coarsened segments may combine a **main road and a side alley**,
 
 ---
 ![image](https://github.com/user-attachments/assets/29714676-e2b3-4a12-8a4c-4534538fa147)
+---
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Statistic | Value
+-- | --
+Count | 407
+Mean | 3.86
+Standard Deviation | 0.93
+Min | 2
+25th Percentile | 4
+Median (50%) | 4
+75th Percentile | 4
+Max | 6
+
+</body></html><!--EndFragment-->
+</body>
+</html>
