@@ -33,5 +33,4 @@ This Wiki is divided into the following sections:
 - [[Graph Construction Methods]] : Separate designs from David and Pieter.
 - [[Model Architecture]] : Shared neural architectures used with each graph.
 - [[Evaluation & Visualization]] : Metrics and map outputs from our experiments.
-
----
+- [[Meeting notes]] : Notes of the weekly meetings with the team members
