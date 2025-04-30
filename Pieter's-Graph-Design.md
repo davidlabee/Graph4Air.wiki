@@ -10,7 +10,6 @@ By building multiple versions of the graph at different resolutions, we aim to a
 - Can multi-resolution approaches combine the best of both fine and coarse views?
 
 ---
-
 ## 🧱 Approaches to Aggregating Road Segments
 
 There are different ways to group or merge 50m road segments into larger units:
@@ -87,3 +86,4 @@ This means some coarsened segments may combine a **main road and a side alley**,
 - Add a **maximum deviation** from a straight line as a merging constraint
 
 ---
+![image](https://github.com/user-attachments/assets/29714676-e2b3-4a12-8a4c-4534538fa147)
