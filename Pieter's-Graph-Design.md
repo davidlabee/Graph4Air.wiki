@@ -60,7 +60,7 @@ This approach allows us to build **graph-ready inputs** at 100m, 200m, or 500m r
 
 **Coursening Statistics:**
 * Count | 407 coarsened segments (~200m-segments)
-* Mean | On average each new coarsened segment consists of **3.86** 50m-segments.
+* Mean | On average each coarsened segment consists of **3.86** 50m-segments.
 * Min | 2 50m-segments
 * Max | 6 50m-segments
 
