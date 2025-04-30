@@ -19,6 +19,10 @@ For both a Graph Convolutional Network (GCN) and a Graph Attention Network (GAT)
 
 #### 📌 Higher-Level Questions to Consider:
 
+- **Do we prioritize smooth, visually realistic maps over pure raw accuracy?**
+  - In environmental applications, smoothness could be just as important as minimizing numeric errors.
+  - **Future work** could include metrics beyond MSE/R² (e.g., spatial continuity measures).
+
 - **Why might attention (GAT) be beneficial in this context?**
   - Road segments likely differ in importance (e.g., a major highway vs a side street).
   - Attention allows the model to learn which neighbors matter more for each node’s NO₂ prediction, rather than treating all neighbors equally (as GCN does).
@@ -27,9 +31,6 @@ For both a Graph Convolutional Network (GCN) and a Graph Attention Network (GAT)
   - Since GNNs propagate information across the graph, simply measuring training loss could be misleading.
   - A test set ensures an unbiased evaluation of true generalization performance.
 
-- **Do we prioritize smooth, visually realistic maps over pure raw accuracy?**
-  - In environmental applications, smoothness could be just as important as minimizing numeric errors.
-  - **Future work** could include metrics beyond MSE/R² (e.g., spatial continuity measures).
 
 - **Why not use cross-validation across segments?**
   - Cross-validation would improve robustness by reducing dependency on a single train-test split.
