@@ -54,9 +54,6 @@ The coarsening method we use is a **touch-based, greedy grouping algorithm**. He
 This approach allows us to build **graph-ready inputs** at 100m, 200m, or 500m resolution while keeping the real-world spatial structure intact.
 
 ---
-Absolutely — here's an additional **“Limitations & Criticism”** section written in wiki style, directly following the other sections:
-
----
 
 ## 🗺️ Results
 ![image](https://github.com/user-attachments/assets/29714676-e2b3-4a12-8a4c-4534538fa147)
