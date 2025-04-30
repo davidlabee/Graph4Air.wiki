@@ -58,6 +58,20 @@ Absolutely — here's an additional **“Limitations & Criticism”** section wr
 
 ---
 
+## 🗺️ Results
+![image](https://github.com/user-attachments/assets/29714676-e2b3-4a12-8a4c-4534538fa147)
+
+**Statistics:**
+* Count | 407 new segments
+* Mean | 3.86 50m-segments per group
+* Min | 2 50m-segments
+* Max | 6 50m-segments
+
+**Observations:**
+* Most groups consist of 4 segments, which matches the target group size.
+* The minimum group size is 2, due to geometric constraints or leftover segments.
+* A few larger groups (up to 6) exist, likely caused by singleton merging or dense road connectivity.
+
 ## ⚠️ Limitations & Criticism of the Current Coarsening Method
 
 While the `coarsen_by_touching()` method is practical and preserves physical connectivity, it has some **important limitations** to be aware of:
@@ -86,18 +100,3 @@ This means some coarsened segments may combine a **main road and a side alley**,
 - Add a **maximum deviation** from a straight line as a merging constraint
 
 ---
-![image](https://github.com/user-attachments/assets/29714676-e2b3-4a12-8a4c-4534538fa147)
----
-
-**Statistics:**
-* Count | 407 new segments
-* Mean | 3.86 50m-segments per group
-* Min | 2 50m-segments
-* Max | 6 50m-segments
-
-**Observations:**
-* Most groups consist of 4 segments, which matches the target group size.
-* The minimum group size is 2, due to geometric constraints or leftover segments.
-* A few larger groups (up to 6) exist, likely caused by singleton merging or dense road connectivity.
-
-
