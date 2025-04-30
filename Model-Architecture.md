@@ -1,4 +1,4 @@
-This is the main page for Model Architecture
+This section contains an overview of everything related to Model Architecture. 
 
 Go to:
 - [[Thinking about the Model Architecture]]
