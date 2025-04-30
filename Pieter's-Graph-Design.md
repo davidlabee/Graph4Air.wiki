@@ -55,7 +55,7 @@ This approach allows us to build **graph-ready inputs** at 100m, 200m, or 500m r
 
 ---
 
-## 🗺️ Results
+## 🗺️ Results - Target Size = 4 (~200m segments)
 ![image](https://github.com/user-attachments/assets/29714676-e2b3-4a12-8a4c-4534538fa147)
 
 **Statistics:**
