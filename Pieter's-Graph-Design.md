@@ -55,3 +55,35 @@ The coarsening method we use is a **touch-based, greedy grouping algorithm**. He
 This approach allows us to build **graph-ready inputs** at 100m, 200m, or 500m resolution while keeping the real-world spatial structure intact.
 
 ---
+Absolutely — here's an additional **“Limitations & Criticism”** section written in wiki style, directly following the other sections:
+
+---
+
+## ⚠️ Limitations & Criticism of the Current Coarsening Method
+
+While the `coarsen_by_touching()` method is practical and preserves physical connectivity, it has some **important limitations** to be aware of:
+
+### 🌀 1. **Non-linear Segment Grouping**
+The method grows groups by touching neighbors, without considering **directionality** or **road curvature**.  
+As a result, it may:
+- Merge segments **around a sharp bend or intersection**
+- Produce **irregular shapes** that are not always straight or linear
+
+This is a potential issue because:
+- Air pollution often follows the **linear flow of traffic and wind**, not necessarily physical connectivity
+- Merging across corners may **mix unrelated micro-environments**, especially in dense urban areas
+
+### 📐 2. **No Constraint on Geometry Shape**
+The algorithm does not enforce constraints like:
+- Max turning angle between merged segments
+- Road classification or road name consistency
+- Straightness or axial continuity
+
+This means some coarsened segments may combine a **main road and a side alley**, or segments that don't reflect a single pollution profile.
+
+### 💡 Possible Improvements
+- Introduce **angle-based filtering**: only merge segments if the turning angle is below a threshold
+- Use **road network metadata** (e.g., road name, direction) to restrict grouping
+- Add a **maximum deviation** from a straight line as a merging constraint
+
+---
