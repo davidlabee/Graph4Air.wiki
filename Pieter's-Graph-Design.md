@@ -59,8 +59,8 @@ This approach allows us to build **graph-ready inputs** at 100m, 200m, or 500m r
 ![image](https://github.com/user-attachments/assets/29714676-e2b3-4a12-8a4c-4534538fa147)
 
 **Statistics:**
-* Count | 407 new segments
-* Mean | 3.86 50m-segments per group
+* Count | 407 aggregated segments (~200m-segments)
+* Mean | On average each newly aggregated segment consists of **3.86** 50m-segments.
 * Min | 2 50m-segments
 * Max | 6 50m-segments
 
