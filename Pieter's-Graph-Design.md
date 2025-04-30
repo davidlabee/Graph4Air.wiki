@@ -88,20 +88,16 @@ This means some coarsened segments may combine a **main road and a side alley**,
 ---
 ![image](https://github.com/user-attachments/assets/29714676-e2b3-4a12-8a4c-4534538fa147)
 ---
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Statistic | Value
--- | --
-Count | 407
-Mean | 3.86
-Standard Deviation | 0.93
-Min | 2
-25th Percentile | 4
-Median (50%) | 4
-75th Percentile | 4
-Max | 6
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+**Statistics:**
+* Count | 407 new segments
+* Mean | 3.86 50m-segments per group
+* Min | 2 50m-segments
+* Max | 6 50m-segments
+
+**Observations:**
+* Most groups consist of 4 segments, which matches the target group size.
+* The minimum group size is 2, due to geometric constraints or leftover segments.
+* A few larger groups (up to 6) exist, likely caused by singleton merging or dense road connectivity.
+
+
