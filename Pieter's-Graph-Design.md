@@ -57,6 +57,7 @@ This approach allows us to build **graph-ready inputs** at 100m, 200m, or 500m r
 
 ## 🗺️ Results - Target Size = 4 (~200m segments)
 ![image](https://github.com/user-attachments/assets/29714676-e2b3-4a12-8a4c-4534538fa147)
+![image](https://github.com/user-attachments/assets/fad42d20-0b35-4123-9eb6-8597d5d36065)
 
 **Coursening Statistics:**
 * Count | 407 coarsened segments (~200m-segments)
