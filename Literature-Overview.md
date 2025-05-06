@@ -42,6 +42,10 @@ This section serves as a curated and annotated bibliography of the most relevant
 📍[A Deep Learning Approach Using Graph Neural Networks for Anomaly Detection in Air Quality Data Considering Spatiotemporal Correlations](https://ieeexplore.ieee.org/abstract/document/9877800)
 > They proposed a Context-augmented Graph Autoencoder (Con-GAE) model that detects **anomalies in air quality data** by constructing spatiotemporal graph structures from multivariate and multi-station data, effectively capturing spatial and temporal correlations for improved **abnormal event** detection.
 
+📍[Interpretable Crowd Flow Prediction with Spatial-Temporal Self-Attention] (https://www.semanticscholar.org/paper/Interpretable-Crowd-Flow-Prediction-with-Lin-Jia/e7cc8d084e40c87ef090e0dc1010ab0d0e389350)
+> They proposed a Spatial-Temporal Self-Attention Network (STSAN) that avoids splitting spatial and temporal features by using a unified encoding gate and positional/time encodings. Their model uses a multi-aspect attention mechanism to directly capture and interpret complex spatial-temporal dependencies. It outperformed state-of-the-art models by reducing inflow and outflow RMSE by 16% and 8% respectively on the Taxi-NYC dataset.
+
+
 📍 **SOURCES ON AIR QUALITY WITH MOBILE SENSORS?**
 
 ---
@@ -57,6 +61,9 @@ This section serves as a curated and annotated bibliography of the most relevant
 
 📍 [Construction and Inference Method of Semantic-Driven, Spatio-Temporal Knowledge Graphs](https://www.mdpi.com/2220-9964/13/9/327)
 >Proposes a method that combines qualitative descriptions with quantitative distances to improve the accuracy of geospatial queries, enhancing the expressiveness and adaptability of traditional quantitative queries.
+📍 [Construction and Inference Method of Semantic-Driven, Spatio-Temporal Knowledge Graphs](https://www.mdpi.com/2220-9964/13/9/327)
+
+***
 
 📍*Add literature describing how graphs are constructed from raw geospatial or road-level data.*
 
