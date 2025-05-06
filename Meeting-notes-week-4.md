@@ -21,6 +21,9 @@
 - Identified computational limitations when comparing all node pairs; kernel crashed repeatedly due to memory constraints.
 - Developed and implemented a more efficient approach where only node pairs within the specified spatial range are compared. But still waiting a long time for results.
 ## 🗒️ New Meeting Notes
-- 
-- 
 
+**Notes for David:**
+- David's idea: create clusters of nodes to optimize the feature similarity augmentation
+- Zhendong can give access to multiple cpu cores. This could be useful for David.
+- Zhendong: parallelize the similarity function.
+- Zhendong: rather than optimize by leaving nodes out we should find similarity between ALL pairs of nodes.
