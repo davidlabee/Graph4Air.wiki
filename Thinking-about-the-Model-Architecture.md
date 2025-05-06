@@ -18,6 +18,8 @@ For both a Graph Convolutional Network (GCN) and a Graph Attention Network (GAT)
 - **Apply the trained model to all nodes for visualization/mapping**  
   ➤ *Why?* In real-world deployment, predictions are needed for every node such that interpretable spatial maps can be produced.
 
+- During training, test node features and edges are used, but their **target values are not**.
+
 #### 📌 Higher-Level Questions to Consider:
 
 - **Do we prioritize smooth, visually realistic maps over pure raw accuracy?**
