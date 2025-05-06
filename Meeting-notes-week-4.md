@@ -15,8 +15,11 @@
 - Created graph on a different aggregation level. Progress and thougts -> [[Pieter's Graph Design]]
 
 **Progress David:**
-- 
-- 
+- Worked on drafting and refining the introduction section of the thesis report in LaTeX.
+- Conducted additional literature research on graph structure augmentation techniques, with a focus on similarity-based edge addition and spatial graph applications.
+- Attempted to run multiple parameter configurations of the graph augmentation method on the full Amsterdam road network.
+- Identified computational limitations when comparing all node pairs; kernel crashed repeatedly due to memory constraints.
+- Developed and implemented a more efficient approach where only node pairs within the specified spatial range are compared, improving scalability for city-scale augmentation.
 
 ## 🗒️ New Meeting Notes
 - 
