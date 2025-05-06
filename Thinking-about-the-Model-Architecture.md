@@ -4,6 +4,7 @@ Before model training, it is important to clarify the purpose, assumptions, and 
   - *Is it interpolation across known road segments?* (predicting better values across an already covered network)  
   - *Or is it true extrapolation to unseen segments?* (generalizing to entirely new areas not present in the training graph)  
   ➤ If the goal is extrapolation, further experiments with held-out graph partitions or new cities would be needed (**future work**).
+  - External NO2 validation on Palmes Tubes (paper Jules and Zhendong) **[ask supervisors about this]**
 
 #### 📌 Initial idea for Core Workflow:
 For both a Graph Convolutional Network (GCN) and a Graph Attention Network (GAT); 
