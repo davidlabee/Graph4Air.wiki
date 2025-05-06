@@ -29,8 +29,8 @@
 - Zhendong can give access to multiple cpu cores. This could be useful for David.
 - Zhendong: parallelize the similarity function.
 - Zhendong: rather than optimize by leaving nodes out we should find similarity between ALL pairs of nodes.
-**Notes for Pieter:**
+Notes for Pieter:
 - 
-**General notes:**
+General notes:
 - 
 
