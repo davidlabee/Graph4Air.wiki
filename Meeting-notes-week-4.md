@@ -20,6 +20,8 @@
 - Attempted to run multiple parameter configurations of the graph augmentation method on the full Amsterdam road network.
 - Identified computational limitations when comparing all node pairs; kernel crashed repeatedly due to memory constraints.
 - Developed and implemented a more efficient approach where only node pairs within the specified spatial range are compared. But still waiting a long time for results.
+
+--- 
 ## 🗒️ New Meeting Notes
 
 **Notes for David:**
