@@ -1,7 +1,4 @@
-GeoDataFrame ──▶ Feature matrix (x) ──▶ Model input
-       │
-       └──▶ Build Graph ──▶ edge_index ──▶ Model input
-
+![image](https://github.com/user-attachments/assets/9b77bede-f43f-429a-b9e0-35396ffe2e3c)
 
 - `x`: Node feature matrix extracted from the GeoDataFrame (one row per segment)
 - `edge_index`: Edge list defining how nodes (segments) are connected
