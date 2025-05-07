@@ -43,4 +43,6 @@ For both a Graph Convolutional Network (GCN) and a Graph Attention Network (GAT)
   - We could split off a small validation set from training nodes to monitor overfitting earlier.
   - **Future work:** Add an explicit validation set (`val_mask`) and implement early stopping based on validation loss.
 
+- **How do we handle missing values?**
+
 ***
