@@ -36,7 +36,7 @@ Next, we turn the road network into a graph suitable for training GNNs:
 - **Node Features**: scaled attributes like traffic,
 - **Target**: NO₂ level for each segment.
 
-We also impute some of the missing values
+We also impute some of the **missing values**
  - We handle missing target values by identifying connected chains of missing nodes, imputing short(<=3) chains using the mean of neighboring known values, and dropping larger disconnected regions. This we will be training/testing our model on the imputed nodes but **not on the dropped nodes**.
 
 We convert everything into PyTorch Geometric’s `Data` format and create a **train-test split** at the node level:
