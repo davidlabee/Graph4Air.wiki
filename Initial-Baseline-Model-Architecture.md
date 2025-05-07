@@ -1,3 +1,7 @@
+GeoDataFrame ──▶ Feature matrix (x) ──▶ Model input
+       │
+       └──▶ Build Graph ──▶ edge_index ──▶ Model input
+
 ### 🗺️ Step 1: Building a Connected Road Network
 
 Now that we have thought about some potential challenges we can start working on the model. We start by loading a GeoJSON file containing thousands of road segments in a city. Each segment represents a geometry (like a polyline) with additional features such as traffic or environmental indicators. For our first implementation we focus our analysis, we extract a connected subgraph of 1500 segments. This is done by:
