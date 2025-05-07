@@ -1,8 +1,4 @@
-GeoDataFrame ──▶ Feature matrix (x) ──▶ Model input
-
-       │
-
-       └──▶ Build Graph ──▶ edge_index ──▶ Model input
+<pre> GeoDataFrame ├──▶ Feature matrix (`x`) ──────────────┐ │ │ └──▶ Build Graph ──▶ `edge_index` ──────┘ │ ▼ Model Input </pre>
 
 ### 🗺️ Step 1: Building a Connected Road Network
 
