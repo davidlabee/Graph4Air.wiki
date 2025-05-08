@@ -4,7 +4,9 @@
 - `edge_index`: Edge list defining how nodes (segments) are connected
 - The model uses `x` and `edge_index` assuming that the row index in `x` matches the node ID in `edge_index`
 
-### Step 1: Loading data
+### 🧪 Step 1: Loading the data
+
+We load the 
 
 ### ⚙️ Step 2: Feature Scaling and Distribution Checks
 
