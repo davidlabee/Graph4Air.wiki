@@ -5,6 +5,7 @@
   - [[Davids Graph literature]]
 - [[Data Exploration]]
 - [[Graph Construction Methods]]
+  - [[Baseline Graph Design]]
   - [[David's Graph Design]]
   - [[Pieter's Graph Design]]
 - [[Model Architecture]]
