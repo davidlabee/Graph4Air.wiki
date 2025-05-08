@@ -4,18 +4,7 @@
 - `edge_index`: Edge list defining how nodes (segments) are connected
 - The model uses `x` and `edge_index` assuming that the row index in `x` matches the node ID in `edge_index`
 
-
-### 🗺️ Step 1 **(optional)**: Building a Connected Road Network
-
-Now that we have thought about some potential challenges we can start working on the model. We start by loading a GeoJSON file containing thousands of road segments in a city. Each segment represents a geometry (like a polyline) with additional features such as traffic or environmental indicators. For our first implementation we focus our analysis, we extract a connected subgraph of 1500 segments. This is done by:
-
-- Selecting a road segment from the middle of the dataset,
-- Expanding outward by including segments that physically touch the current area,
-- Stopping when we’ve gathered 1500 connected segments.
-
-This gives us a smaller area of the city where road segments are still meaningfully connected. Later we will focus on expanding our model to the entire dataset.
-
-***
+### Step 1: Loading data
 
 ### ⚙️ Step 2: Feature Scaling and Distribution Checks
 
