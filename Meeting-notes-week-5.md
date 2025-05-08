@@ -23,7 +23,7 @@
 ## 🗒️ Progress since last meeting
 
 ### **Pieter**
-- Created function for handling missing target(NO2) values in baseline graph construction -> [[]]
+- Created function for handling missing target(NO2) values in baseline graph construction -> [[Baseline Graph Design]]
 - Organized all the code in different notebooks
    - Data exploration
    - Baseline Graph
