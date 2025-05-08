@@ -3,9 +3,9 @@
 ## 🗒️ Last Meeting’s Feedback
 
 ### **Feedback for Pieter**
-- Continue refining baseline GAT/GCN architectures and document choices in the wiki.  
 - Confirm current aggregation method “works well enough” for initial experiments.
 - Check the stats (distribution) of the current aggregation and try other options.
+- Think about alternative graph construction with Highway segments separate from the rest.
 
 ### **Feedback for David**
 - Propose **clustering nodes** first to optimize feature-similarity augmentation.  
@@ -13,8 +13,9 @@
 - Instead of leaving nodes out, try to compute similarity across **all** node pairs.
 
 ### **General Notes**
-- **External validation**: Zhendong is to provide Palmes tube data for final validation—and possibly include in training.  
-- **Evaluation Metrics**: Validate using the Palmes dataset; report MAE and RMSE.  
+- Continue **refining baseline** GAT/GCN architectures and document choices in the wiki.  
+- **External validation**: Use Palmes tube data for final validation—and possibly include in training.  
+- **Evaluation Metrics**: Report PearsonR, MAE and RMSE.
 - **Dataset Imbalance**: Highway segments dominate; consider penalizing over-represented classes in the loss.
 
 ---
