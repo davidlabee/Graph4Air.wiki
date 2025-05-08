@@ -14,7 +14,7 @@
 ### **Pieter**
 - Thought through the general GNN workflow → [[Thinking about the Model Architecture]]  
 - Drafted the Model Architecture page for the Baseline Models → [[Initial Baseline Model Architecture]]  
-- Created a graph at a different aggregation level; shared progress and notes → [[Pieter’s Graph Design]]
+- Created a graph at a different aggregation level; shared progress and notes → [[Pieter's Graph Design]]
 
 ### **David**
 - Drafted and refined the introduction section of the thesis report in LaTeX.  
