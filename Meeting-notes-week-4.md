@@ -23,6 +23,9 @@
 - Implemented an optimized approach comparing only node pairs within spatial range—still awaiting full results.
 
 ---
+
+## 🗒️ New Meeting Notes
+
 ### **General Notes**
 - **External validation**: Zhendong to provide Palmes tube data for final validation—and possibly include in training.  
 - **Train/Test Split**: Use an 80% node‐mask for training; model sees features for all nodes but only labels for the 80%.  
@@ -40,8 +43,6 @@
 - Pieter demonstrated his GitHub wiki updates on the baseline model architecture.  
 - Pieter showcased progress on data aggregation—current square‐grid approach is functional.  
 - David shared preliminary results of the optimized similarity algorithm (still running).
-
-## 🗒️ New Meeting Notes
 
 ### **Feedback for David**
 - Propose **clustering nodes** first to optimize feature-similarity augmentation.  
