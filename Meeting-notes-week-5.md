@@ -33,10 +33,10 @@
 ### **General Notes**
 - ...
 
-### **Feedback for David**
+### **Feedback for Pieter**
 - ...
 
-### **Feedback for Pieter**
+### **Feedback for David**
 - ...
 
 ---
