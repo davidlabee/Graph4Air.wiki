@@ -13,5 +13,9 @@ To improve data quality, we address **missing target values** (NO2d) using a sim
 
 The resulting cleaned graph and GeoDataFrame are saved for downstream graph learning tasks.
 
+**Mean Imputation on chains with length <= 3**
 
-SOME VISUAL
+- ✅ Imputed 982 nodes using neighbor-based chain mean.
+- 🗑️ Dropped 949 nodes in 168 regions.
+
+![image](https://github.com/user-attachments/assets/8b73210d-c54a-4a80-860c-8a264efbedb5)
