@@ -5,6 +5,7 @@
 ### **Feedback for Pieter**
 - Continue refining baseline GAT/GCN architectures and document choices in the wiki.  
 - Confirm current aggregation method “works well enough” for initial experiments.
+- Check the stats (distribution) of the current aggregation and try other options.
 
 ### **Feedback for David**
 - Propose **clustering nodes** first to optimize feature-similarity augmentation.  
