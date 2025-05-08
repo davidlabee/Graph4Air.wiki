@@ -55,4 +55,4 @@
 
 ---
 
-**Next Meeting:** 6 May 2025, 14:00  
+**Next Meeting:** 13 May 2025, 11:00  
