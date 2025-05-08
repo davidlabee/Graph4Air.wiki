@@ -23,7 +23,13 @@
 ## 🗒️ Progress since last meeting
 
 ### **Pieter**
-- ...
+- Created function for handling missing target(NO2) values
+- Organized all the code in different notebooks
+   - Data exploration
+   - Baseline Graph
+   - Basic GNN models
+   - Multi Resolution model
+- updated wiki
 
 ### **David**
 - ...
