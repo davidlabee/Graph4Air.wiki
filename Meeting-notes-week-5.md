@@ -19,7 +19,7 @@
 
 ---
 
-## 🗒️ Progress
+## 🗒️ Progress since last meeting
 
 ### **Pieter**
 - ...
