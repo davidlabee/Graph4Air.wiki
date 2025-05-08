@@ -43,7 +43,7 @@
 
 ## 🗒️ New Meeting Notes
 
-### **Notes for David**
+### **Feedback for David**
 - Propose **clustering nodes** first to optimize feature-similarity augmentation.  
 - Zhendong will grant access to multiple CPU cores to speed up pairwise similarity.  
 - Zhendong to **parallelize** the similarity-computation function.  
