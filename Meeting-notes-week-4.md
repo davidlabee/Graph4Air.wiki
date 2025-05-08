@@ -28,6 +28,8 @@
 - **Train/Test Split**: Use an 80% node‐mask for training; model sees features for all nodes but only labels for the 80%.  
 - **Evaluation Metrics**: Validate using the Palmes dataset; report MAE and RMSE.  
 - **Dataset Imbalance**: Highway segments dominate; consider penalizing over-represented classes in the loss.
+- Continue refining baseline GAT/GCN architectures and document choices in the wiki.  
+
 
 #### We Thought About the Model Architecture
 - Discussed external validation workflow with Palmes data—could be integrated into training or held out.  
@@ -47,9 +49,11 @@
 - Zhendong to **parallelize** the similarity-computation function.  
 - Instead of leaving nodes out, compute similarity across **all** node pairs.
 
-### **Notes for Pieter**
-- Continue refining baseline GAT/GCN architectures and document choices in the wiki.  
+
+### **Feedback for Pieter**
 - Continue working on this data aggregation method and start testing with the models.
+- Check the stats (distribution) of the current aggregation and try other options.
+- Think about alternative graph construction with Highway segments separate from the rest.
 
 ---
 
