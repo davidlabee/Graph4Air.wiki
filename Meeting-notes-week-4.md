@@ -23,6 +23,21 @@
 - Implemented an optimized approach comparing only node pairs within spatial range—still awaiting full results.
 
 ---
+### **General Notes**
+- **External validation**: Zhendong to provide Palmes tube data for final validation—and possibly include in training.  
+- **Train/Test Split**: Use an 80% node‐mask for training; model sees features for all nodes but only labels for the 80%.  
+- **Evaluation Metrics**: Validate using the Palmes dataset; report MAE and RMSE.  
+- **Dataset Imbalance**: Highway segments dominate; consider penalizing over-represented classes in the loss.
+
+#### We Thought About the Model Architecture
+- Discussed external validation workflow with Palmes data—could be integrated into training or held out.  
+- Revisited train/test masking strategy and its impact on interpolation quality.  
+- Confirmed MAE/RMSE as primary metrics.
+
+#### We Also Did Some Things
+- Pieter demonstrated his GitHub wiki updates on the baseline model architecture.  
+- Pieter showcased progress on data aggregation—current square‐grid approach is functional.  
+- David shared preliminary results of the optimized similarity algorithm (still running).
 
 ## 🗒️ New Meeting Notes
 
@@ -33,25 +48,8 @@
 - Instead of leaving nodes out, compute similarity across **all** node pairs.
 
 ### **Notes for Pieter**
-- Develop the **square-grid aggregation** approach in detail—Pieter will prepare an overview.  
 - Continue refining baseline GAT/GCN architectures and document choices in the wiki.  
-- Confirm current aggregation method “works well enough” for initial experiments.
-
-### **General Notes**
-- **External validation**: Zhendong to provide Palmes tube data for final validation—and possibly include in training.  
-- **Train/Test Split**: Use an 80% node‐mask for training; model sees features for all nodes but only labels for the 80%.  
-- **Evaluation Metrics**: Validate using the Palmes dataset; report MAE and RMSE.  
-- **Dataset Imbalance**: Highway segments dominate; consider penalizing over-represented classes in the loss.
-
-#### We Thought About the Model Architecture
-- Discussed external validation workflow with Palmes data—could be integrated into training or held out.  
-- Revisited train/test masking strategy and its impact on interpolation quality.  
-- Confirmed MAE/RMSE as primary metrics; noted imbalance issues.
-
-#### We Also Did Some Things
-- Pieter demonstrated his GitHub wiki updates on the baseline model architecture.  
-- Pieter showcased progress on data aggregation—current square‐grid approach is functional.  
-- David shared preliminary results of the optimized similarity algorithm (still running).
+- Continue working on this data aggregation method and start testing with the models.
 
 ---
 
