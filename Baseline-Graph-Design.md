@@ -1,5 +1,3 @@
-**🧭 Baseline Graph Design**
-
 We construct a graph-based representation of the road network using the GeoJSON dataset provided by our supervisors. Each road segment becomes a node, and edges are created between segments that physically touch based on their geometry. This spatial connectivity ensures that the graph reflects real-world road adjacency.
 
 Before modeling, we optionally extract a **manageable subset** of the network by:
