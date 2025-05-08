@@ -29,7 +29,7 @@
    - Baseline Graph
    - Basic GNN models
    - Multi Resolution model
-- updated wiki -> [[]]
+- updated wiki -> [[Baseline Model Architecture]]
 
 ### **David**
 - ...
