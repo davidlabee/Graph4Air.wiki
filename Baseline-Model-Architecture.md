@@ -6,7 +6,7 @@
 
 ### 🧪 Step 1: Loading the data
 
-We load the 
+We load the road network using the GeoJSON dataset provided by our supervisors.
 
 ### ⚙️ Step 2: Feature Scaling and Distribution Checks
 
