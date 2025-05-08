@@ -9,7 +9,7 @@
   - [[Pieter's Graph Design]]
 - [[Model Architecture]]
   - [[Thinking about the Model Architecture]]
-  - [[Initial Baseline Model Architecture]]
+  - [[Baseline Model Architecture]]
   - [[Definitive Model Architecture]]
 - [[Evaluation & Visualization]]
 - [[Meeting notes]]
