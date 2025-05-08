@@ -19,17 +19,3 @@ The resulting cleaned graph and GeoDataFrame are saved for downstream graph lear
 - 🗑️ Dropped 949 nodes in 168 regions.
 
 ![image](https://github.com/user-attachments/assets/8b73210d-c54a-4a80-860c-8a264efbedb5)
-
-
-
-### **(optional)**: Building a Connected Road Network
-
-We start by loading the original GeoJSON file containing thousands of road segments in a city. Each segment represents a geometry (like a polyline) with additional features such as traffic or environmental indicators. For our first implementation we focus our analysis, we extract a connected subgraph of 1500 segments. This is done by:
-
-- Selecting a road segment from the middle of the dataset,
-- Expanding outward by including segments that physically touch the current area,
-- Stopping when we’ve gathered 1500 connected segments.
-
-This gives us a smaller area of the city where road segments are still meaningfully connected. Later we will focus on expanding our model to the entire dataset.
-
-***
