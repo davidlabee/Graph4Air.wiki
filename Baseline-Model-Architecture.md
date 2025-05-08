@@ -6,7 +6,7 @@
 
 ### 🧪 Step 1: Loading the data
 
-We load the road network using the GeoJSON dataset provided by our supervisors. (We use geopandas to convert the GeoJson file to a geodataframe)
+We load the road network using the GeoJSON dataset provided by our supervisors. (We use geopandas to convert the GeoJson file to a GeoDataFrame)
 
 ### ⚙️ Step 2: Feature Scaling and Distribution Checks
 
