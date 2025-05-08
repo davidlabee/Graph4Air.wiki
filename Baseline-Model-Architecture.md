@@ -51,7 +51,7 @@ This setup allows us to train GNNs that learn from the graph structure.
 
 We define and train a **Graph Convolutional Network (GCN)**:
 
-- It uses two GCN layers to propagate information through the graph,
+- It uses three GCN layers to propagate information through the graph,
 - Trains over 200 epochs on training nodes,
 - Evaluation is done using MSE and R² on test nodes only,
 - The model’s performance is visualized using:
