@@ -30,6 +30,7 @@
    - Basic GNN models
    - Multi Resolution model
 - updated wiki -> [[Baseline Model Architecture]]
+- 
 
 ### **David**
 - ...
