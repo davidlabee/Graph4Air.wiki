@@ -44,17 +44,17 @@ Overfitting happens when a model is too complex — it learns not just the gener
 
 ## Tests done on train/test splits
 **Baseline GCN**
-|Split| Pearson R | RMSE | MAE |
-|-----|-----------|------|-----|
-|80/20| Pearson R | RMSE | MAE |
-|60/40 | Pearson R | RMSE | MAE |
-|40/60| Pearson R | RMSE | MAE |
-|20/80| Pearson R | RMSE | MAE |
+|Split| Pearson R | RMSE | MAE | Error plot |
+|-----|-----------|------|-----|------------|
+|80/20|  |  |  |   |
+|60/40|0.72|8.76|6.26|![image](https://github.com/user-attachments/asets/0ca20589-092a-423c-b4c5-0bb19aecc024)|
+|40/60|0.71|8.73|6.25|![image](https://github.com/user-attachments/assets/8e67f38d-4dc6-4a0f-8a48-7ed2f91571b0)|
+|20/80|0.71|8.80|6.28|![image](https://github.com/user-attachments/assets/489388eb-037e-4320-bfe3-517c4d438605)|
 
 **Baseline GAT**
-|Split| Pearson R | RMSE | MAE |
-|-----|-----------|------|-----|
-|80/20| Pearson R | RMSE | MAE |
-|60/40 | Pearson R | RMSE | MAE |
-|40/60| Pearson R | RMSE | MAE |
-|20/80| Pearson R | RMSE | MAE |
+|Split| Pearson R | RMSE | MAE | Error plot |
+|-----|-----------|------|-----|------------|
+|80/20|  |  |  |  |
+|60/40|0.76|8.17|5.77|![image](https://github.com/user-attachments/assets/1c263980-5b2e-4deb-8086-04eec8914303)|
+|40/60|0.76|8.14|5.76|![image](https://github.com/user-attachments/assets/c796f1d7-1547-4cc1-887c-4bbafb490813)|
+|20/80|0.75|8.24|5.81|![image](https://github.com/user-attachments/assets/f734a129-60d2-4a73-98f9-27039d439946)|
