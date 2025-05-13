@@ -1,5 +1,3 @@
-# 📚 Bias and Overfitting in Road-Network GNNs
-
 This page discusses how bias and overfitting affect Graph Neural Networks (GNNs), particularly in the context of your thesis: *predicting NO₂ levels using road network data* with a **transductive learning** setup.
 
 ---
