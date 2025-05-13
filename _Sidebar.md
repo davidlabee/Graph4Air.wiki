@@ -11,7 +11,7 @@
 - [[Model Architecture]]
   - [[Thinking about the Model Architecture]]
   - [[Transductive vs Inductive Learning in GNNs]]
-  - [[Bias and Overfitting in Road-Network GNNs]]
+  - [[Bias and Overfitting in Road‐Network GNNs]]
   - [[Baseline Model Architecture]]
   - [[Definitive Model Architecture]]
 - [[Evaluation & Visualization]]
