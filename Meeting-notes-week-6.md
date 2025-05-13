@@ -6,26 +6,25 @@
 
 ## 🗒️ Last Meeting’s Feedback
 
-### **Feedback for Pieter**
-- ...
-- ...
-- ...
-
-### **Feedback for David** 
-- ...  
-- ...
-
 ### **General Notes**
-- Use a mask instead for the missing values and compare this Pieters method
-- Put the created Jupyter notebooks on Github as well
-- Fill in the scores page with all the scores 
-- Think about bias, overfitting and look at ways to prevent these
-- Try the cross validation
-- Look at a specific python package for graph neural networks
-- Evaluate against the Palmes dataset for both!
-- If you are satisfied with the current graph structure look into hyperparameter tuning and:
-  - For Pieter combine 
-  - If there is a way to take half of the Palmes measurements into the graph structure
+- Check the **unit for NO2d** data. Is it the same as in the research of the supervisors?
+- Should we use a **mask for the missing values** instead of mean imputation + dropping?
+- What is the effect of the current **imputation function** on performance?
+- Put the created Colab **notebooks** on Github as well.
+- Fill in the [[Scoreboard]] page to **document results**.
+- Try the **cross validation** to see if there is overfitting.
+- Think about bias, **overfitting** and look at ways to prevent these.
+- Also consider other **GNN python packages**.
+- Do **external validation** on the Palmes dataset for all models. (could maybe be done during hyperparameter tuning)
+- If you are satisfied with the current graph structure look into **hyperparameter tuning** 
+- Is there is a way to take 'half' of the **Palmes measurements** into the graph structure (for training)
+
+### **Feedback for Pieter**
+- Optional: try multiscale graphs where aggregation happens based on **road types**.
+
+
+### **Feedback for David**
+- For next week create some good comparisons of the graph augmentation model with different parameters, scores and the baseline model scores. 
 
 ---
 
