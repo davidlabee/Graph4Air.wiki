@@ -51,9 +51,9 @@
 - Think about bias, **overfitting** and look at ways to prevent these.
 - Also consider other **GNN python packages**.
 - Do **external validation** on the Palmes dataset for all models. (could maybe be done during hyperparameter tuning)
-- If you are satisfied with the current graph structure look into hyperparameter tuning and:
-  - For Pieter combine 
-  - If there is a way to take half of the Palmes measurements into the graph structure
+- If you are satisfied with the current graph structure look into **hyperparameter tuning** 
+- For Pieter combine 
+- If there is a way to take half of the Palmes measurements into the graph structure
 
 ### **Feedback for Pieter**
 -
