@@ -45,6 +45,7 @@ Overfitting happens when a model is too complex — it learns not just the gener
 ## Tests done on train/test splits
 baseline GCN
 |Split| Pearson R | RMSE | MAE |
+|-----|-----------|------|-----|
 |80/20| Pearson R | RMSE | MAE |
 |60/40 | Pearson R | RMSE | MAE |
 |40/60| Pearson R | RMSE | MAE |
