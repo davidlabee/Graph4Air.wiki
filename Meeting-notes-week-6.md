@@ -11,7 +11,7 @@
 ### **General Notes**
 - Check the **unit for NO2d** data. Is it the same as in the research of the supervisors?
 - Should we use a **mask for the missing values** instead of mean imputation + dropping?
-- What is the effect of the current **imputation function** on performance?
+- What is the effect of the current **imputation function** on performance? Should imputation be increased to include longer chains?
 - Put the created Colab **notebooks** on Github as well.
 - Fill in the [[Scoreboard]] page to **document results**.
 - Try the **cross validation** to see if there is overfitting.
