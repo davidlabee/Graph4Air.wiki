@@ -4,9 +4,9 @@ This table helps track and compare results between team members for each graph c
 
 | Contributor | Graph Construction | Model Name | # Layers | # Epochs | Pearson R | MAE  | RMSE | Map Link |
 |-------------|--------------------|------------|----------|----------|-----------|------|------|----------|
-|Baseline|50m seg + Mean Imputation|GCN|3|     |      |      |      |none|
-|Baseline|50m seg + Mean Imputation|GAT|3|     |      |      |      |none|
-|Pieter|MultiRes-8seg|GAT|3|0.81|5.13|7.42|none|
+|Baseline|50m seg + Mean Imputation|GCN|3|200|0.72|6.17|8.65|      |none|
+|Baseline|50m seg + Mean Imputation|GAT|3|200|0.75|5.86|8.26|      |none|
+|Pieter|MultiRes-8seg|GAT|3|200|0.81|5.13|7.42|none|
 |             |                    |            |          |          |           |      |      |          |
 |             |                    |            |          |          |           |      |      |          |
 |             |                    |            |          |          |           |      |      |          |
