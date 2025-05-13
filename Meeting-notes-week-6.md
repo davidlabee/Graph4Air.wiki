@@ -22,6 +22,7 @@
 - Is there is a way to take 'half' of the **Palmes measurements** into the graph structure (for training)
 
 ### **Feedback for Pieter**
+- Refine basic aggregation method using existing graph partitioning algorithms.
 - Optional: try multiscale graphs where aggregation happens based on **road types**.
 
 
