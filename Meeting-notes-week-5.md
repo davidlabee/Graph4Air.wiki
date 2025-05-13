@@ -29,7 +29,7 @@
    - Basic GNN models
    - Multi Resolution model
 - updated wiki -> [[Baseline Model Architecture]]
-- 
+- first trials with multi-scale GNN
 
 ### **David**
 - Created a little different graph augmentation method
