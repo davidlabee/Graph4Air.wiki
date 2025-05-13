@@ -1,11 +1,11 @@
-## Bias in GNNs
+## 1. Bias in GNNs
 Bias refers to the model’s assumptions that simplify learning. In simple terms:
 
 - High bias means the model is too simple — it underfits the data.
 
 - Example: A linear model trying to fit a curved relationship.
 
-### Inductive bias of GNNs
+### 1.1 Inductive bias of GNNs
 
 GNNs assume that nearby nodes share similar properties (homophily). This bias toward local smoothness is built-in.
 
@@ -17,7 +17,7 @@ GNNs assume that nearby nodes share similar properties (homophily). This bias to
 - Limit number of layers (e.g., 2–3 for most tasks)
 - Use residual connections or Jumping Knowledge to preserve diverse signals
 
-### Message Passing Bias
+### 1.2 Message Passing Bias
 
 GNNs pass information only along edges.
 
