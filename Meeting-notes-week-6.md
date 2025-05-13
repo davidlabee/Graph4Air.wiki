@@ -1,8 +1,10 @@
 # 🗓️ Meeting Notes – 29 April 2025, 14:00
 
 ## 🗒️ Open Feedback
-- ...
-- ...
+- External validation: Use Palmes tube data for final validation—and possibly include in training.
+- Continue refining baseline GAT/GCN architectures and document choices in the wiki
+- Think about **dataset imbalance**: Some road types dominate; consider penalizing over-represented classes in the loss.
+- Pieter: Think about alternative graph construction with Highway segments separate from the rest.
 
 ## 🗒️ Last Meeting’s Feedback
 
