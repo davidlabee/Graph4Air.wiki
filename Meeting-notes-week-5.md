@@ -31,6 +31,7 @@
    - Multi Resolution model
 - updated wiki -> [[Baseline Model Architecture]]
 - first trials with multi-scale GNN look promising
+- created scoreboard -> [[Scoreboard]]
 
 ### **David**
 - Created a little different graph augmentation method
