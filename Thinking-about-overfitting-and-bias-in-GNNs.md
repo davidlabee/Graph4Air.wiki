@@ -1,3 +1,5 @@
+# Bias and Variance in GNNs
+
 ## 1. Bias in GNNs
 Bias refers to the model’s assumptions that simplify learning. In simple terms:
 
