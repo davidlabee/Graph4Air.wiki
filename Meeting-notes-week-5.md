@@ -22,6 +22,7 @@
 ## 🗒️ Progress since last meeting
 
 ### **Pieter**
+- Added all features to the baseline models.
 - Created function for handling missing target(NO2) values in baseline graph construction -> [[Baseline Graph Design]]
 - Organized all the code in different notebooks
    - Data exploration
@@ -29,12 +30,11 @@
    - Basic GNN models
    - Multi Resolution model
 - updated wiki -> [[Baseline Model Architecture]]
-- first trials with multi-scale GNN
+- first trials with multi-scale GNN look promising
 
 ### **David**
 - Created a little different graph augmentation method
 - Will present the first testing results and working of the new graph augmentation method
-
 
 ---
 
