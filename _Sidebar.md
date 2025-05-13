@@ -10,7 +10,7 @@
   - [[Pieter's Graph Design]]
 - [[Model Architecture]]
   - [[Thinking about the Model Architecture]]
-  - [[Inductive vs Transductive Learning]]
+  - [[Transductive vs Inductive Learning in GNNs]]
   - [[Thinking about overfitting and bias in GNNs]]
   - [[Baseline Model Architecture]]
   - [[Definitive Model Architecture]]
