@@ -4,7 +4,7 @@ This table helps track and compare results between team members for each graph c
 
 | Contributor | Graph Construction | Model Name | # Layers | Pearson R | MAE  | RMSE | Map Link |
 |-------------|--------------------|------------|----------|-----------|------|------|----------|
-| Pieter      |      MultiRes 8seg |GAT         |    3     |     0.81  |5.13  |7.42  |          |
+| Pieter      |  MultiRes 8seg     |GAT         |    3     |     0.81  |5.13  |7.42  |          |
 |             |                    |            |          |           |      |      |          |
 |             |                    |            |          |           |      |      |          |
 
