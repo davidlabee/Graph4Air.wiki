@@ -2,11 +2,15 @@
 
 This table helps track and compare results between team members for each graph construction and model configuration. Please fill in the results as you test new combinations.
 
-| Contributor | Graph Construction | Model Name | # Layers | Pearson R | MAE  | RMSE | Map Link |
-|-------------|--------------------|------------|----------|-----------|------|------|----------|
-| Pieter      |  MultiRes 8seg     |GAT         |    3     |     0.81  |5.13  |7.42  |          |
-|             |                    |            |          |           |      |      |          |
-|             |                    |            |          |           |      |      |          |
+| Contributor | Graph Construction | Model Name | # Layers | # Epochs | Pearson R | MAE  | RMSE | Map Link |
+|-------------|--------------------|------------|----------|----------|-----------|------|------|----------|
+|Baseline|50m seg + Mean Imputation|GCN|3|     |      |      |      |none|
+|Baseline|50m seg + Mean Imputation|GAT|3|     |      |      |      |none|
+|Pieter|MultiRes-8seg|GAT|3|0.81|5.13|7.42|none|
+|             |                    |            |          |          |           |      |      |          |
+|             |                    |            |          |          |           |      |      |          |
+|             |                    |            |          |          |           |      |      |          |
+
 
 > ✅ **Instructions:**
 > - Fill in your name under "Contributor"
