@@ -1,60 +1,93 @@
-# Bias and Variance in GNNs
+# 📚 Bias and Overfitting in Road-Network GNNs
 
-## 1. Bias in GNNs
-Bias refers to the model’s assumptions that simplify learning. In simple terms:
+This page discusses how bias and overfitting affect Graph Neural Networks (GNNs), particularly in the context of your thesis: *predicting NO₂ levels using road network data* with a **transductive learning** setup.
 
-- High bias means the model is too simple — it underfits the data.
+---
 
-- Example: A linear model trying to fit a curved relationship.
+## 🔍 1. Bias in GNNs
 
-### 1.1 Inductive bias of GNNs
+Bias refers to model assumptions that simplify learning.
 
-GNNs assume that nearby nodes share similar properties (homophily). This bias toward local smoothness is built-in.
+### 1.1 Homophily Bias
 
-**This can lead to:**
-- Oversmoothing: node representations become too similar across layers
-- Bias toward dominant node types (e.g., over-represented neighborhoods)
+GNNs assume that connected nodes have similar values (homophily).  
+In road networks: *"Nearby segments have similar air quality."*
 
-**Handling:**
-- Limit number of layers (e.g., 2–3 for most tasks)
-- Use residual connections or Jumping Knowledge to preserve diverse signals
+✅ Often valid due to spatial correlation in NO₂  
+❌ Problematic for sudden transitions (e.g., from residential to highway)
+
+**Risks:**
+- **Oversmoothing:** Node features become indistinguishable across layers
+- **Overrepresentation:** Densely sampled regions dominate learning
+
+**Mitigation:**
+- Use 2–3 GNN layers
+- Apply residual connections or Jumping Knowledge
+- Use multi-resolution graphs to balance local/global patterns
+
+---
 
 ### 1.2 Message Passing Bias
 
-GNNs pass information only along edges.
+GNNs rely on graph edges to pass information.
 
-**This can lead to:** 
-- Isolated node regions are poorly learned.
-- Some edges can act as “shortcuts” and potentially spread noise.
+**Implications:**
+- Isolated segments may be poorly learned
+- Noise from some neighbors can propagate
 
-Handling:
-- Graph augmentation to connect isolated areas.
-- Adding attention mechanisms (e.g., GAT) to prioritize informative neighbors.
+**Solutions used:**
+- Graph construction based on physical connectivity (+ optional similarity edges)
+- Multi-resolution graphs to expand message reach
 
-## 2. Overfitting in GNNs
-Overfitting happens when a model is too complex — it learns not just the general pattern, but also the noise in the training data.
+---
 
-- This leads to great performance on the training data but poor performance on new/unseen data.
-- Overfitting is a sign of low bias but high variance.
+## ⚠️ 2. Overfitting in Transductive GNNs
 
+Overfitting happens when a model memorizes noise in the training data.
 
-### 2.1 ....
+### 2.1 Leakage Risk in Transductive Setting
 
+In transductive learning:
+- All nodes (train/test) are visible during training
+- Only test **target values** are masked
 
+⚠️ Test nodes may still receive messages from **training neighbors**, causing **information leakage**
 
-## Tests done on train/test splits
-**Baseline GCN**
-|Split| Pearson R | RMSE | MAE |
-|-----|-----------|------|-----|
-|80/20|0.71|8.81|6.30|
-|60/40|0.72|8.76|6.26|
-|40/60|0.71|8.73|6.25|
-|20/80|0.71|8.80|6.28|
+✅ Fine for *interpolation across the same road network*  
+❌ Not ideal for generalization to **unseen areas**
 
-**Baseline GAT**
-|Split| Pearson R | RMSE | MAE |
-|-----|-----------|------|-----|
-|80/20|0.76|8.18|5.79|
-|60/40|0.76|8.17|5.77|
-|40/60|0.76|8.14|5.76|
-|20/80|0.75|8.24|5.81|
+---
+
+## 🧪 3. Train/Test Split Evaluation
+
+You tested robustness across different splits:
+
+### Baseline GCN
+
+| Split  | Pearson R | RMSE  | MAE  |
+|--------|-----------|-------|------|
+| 80/20  | 0.71      | 8.81  | 6.30 |
+| 60/40  | 0.72      | 8.76  | 6.26 |
+| 40/60  | 0.71      | 8.73  | 6.25 |
+| 20/80  | 0.71      | 8.80  | 6.28 |
+
+### Baseline GAT
+
+| Split  | Pearson R | RMSE  | MAE  |
+|--------|-----------|-------|------|
+| 80/20  | 0.76      | 8.18  | 5.79 |
+| 60/40  | 0.76      | 8.17  | 5.77 |
+| 40/60  | 0.76      | 8.14  | 5.76 |
+| 20/80  | 0.75      | 8.24  | 5.81 |
+
+**Insight:**  
+Model performance is stable across splits → suggests low variance, but possible transductive leakage.
+
+---
+
+## ✅ 4. Summary
+
+- Your GNN uses a **transductive** approach: full graph visible during training, targets masked
+- Overfitting is controlled with dropout, early stopping, and graph design
+- External test locations (e.g., Palmes Tubes) are needed for true generalization tests
+
