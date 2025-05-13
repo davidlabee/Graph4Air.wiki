@@ -13,6 +13,7 @@
   - [[Baseline Model Architecture]]
   - [[Definitive Model Architecture]]
 - [[Evaluation & Visualization]]
+- [[Scoreboard]]
 - [[Meeting notes]]
   - [[Meeting notes week 1]]
   - [[Meeting notes week 2]]
