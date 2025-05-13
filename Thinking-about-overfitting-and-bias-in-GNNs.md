@@ -22,7 +22,7 @@ GNNs assume that nearby nodes share similar properties (homophily). This bias to
 GNNs pass information only along edges.
 
 **This can lead to:** 
-— Isolated node regions are poorly learned.
+- Isolated node regions are poorly learned.
 - Some edges can act as “shortcuts” and potentially spread noise.
 
 Handling:
