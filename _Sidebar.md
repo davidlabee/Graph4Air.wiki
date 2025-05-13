@@ -10,6 +10,7 @@
   - [[Pieter's Graph Design]]
 - [[Model Architecture]]
   - [[Thinking about the Model Architecture]]
+  - [[Thinking about overfitting and bias in GNNs]]
   - [[Baseline Model Architecture]]
   - [[Definitive Model Architecture]]
 - [[Evaluation & Visualization]]
