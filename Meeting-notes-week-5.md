@@ -7,8 +7,7 @@
 - Check the stats (distribution) of the current aggregation and try other options.
 - Think about alternative graph construction with Highway segments separate from the rest.
 
-### **Feedback for David**
-- Propose **clustering nodes** first to optimize feature-similarity augmentation.  
+### **Feedback for David** 
 - **Parallelize** the similarity-computation function.  
 - Instead of leaving nodes out, try to compute similarity across **all** node pairs.
 
@@ -33,7 +32,10 @@
 - 
 
 ### **David**
-- ...
+- Created a little different graph augmentation method
+- Will present the first testing results and working of the new graph augmentation method
+
+
 ---
 
 ## 🗒️ New Meeting Notes
