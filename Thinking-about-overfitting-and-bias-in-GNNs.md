@@ -28,3 +28,12 @@ GNNs pass information only along edges.
 Handling:
 - Graph augmentation to connect isolated areas.
 - Adding attention mechanisms (e.g., GAT) to prioritize informative neighbors.
+
+## 2. Overfitting in GNNs
+Overfitting happens when a model is too complex — it learns not just the general pattern, but also the noise in the training data.
+
+- This leads to great performance on the training data but poor performance on new/unseen data.
+- Overfitting is a sign of low bias but high variance.
+
+
+### 1.2 Message Passing Bias
