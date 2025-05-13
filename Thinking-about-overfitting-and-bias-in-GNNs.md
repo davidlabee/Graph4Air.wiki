@@ -38,4 +38,14 @@ Overfitting happens when a model is too complex — it learns not just the gener
 - Overfitting is a sign of low bias but high variance.
 
 
-### 1.2 Message Passing Bias
+### 2.1 ....
+
+
+
+## Tests done on train/test splits
+baseline GCN
+|Split| Pearson R | RMSE | MAE |
+|80/20| Pearson R | RMSE | MAE |
+|60/40 | Pearson R | RMSE | MAE |
+|40/60| Pearson R | RMSE | MAE |
+|20/80| Pearson R | RMSE | MAE |
