@@ -48,13 +48,16 @@
 - Think about bias, overfitting and look at ways to prevent these
 - Try the cross validation
 - Look at a specific python package for graph neural networks
+- Evaluate against the Palmes dataset for both!
+- If you are satisfied with the current graph structure look into hyperparameter tuning and:
+  - For Pieter combine 
+  - If there is a way to take half of the Palmes measurements into the graph structure
 
 ### **Feedback for Pieter**
-- ...
+-
 
 ### **Feedback for David**
 - For next week create some good comparisons of the graph augmentation model with different parameters, scores and the baseline model scores. 
-- Use the Palmes data as well to evaluate
 
 ---
 
