@@ -1,4 +1,4 @@
-## Biases in GNNs
+## Bias in GNNs
 Bias refers to the model’s assumptions that simplify learning. In simple terms:
 
 - High bias means the model is too simple — it underfits the data.
