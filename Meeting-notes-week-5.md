@@ -52,8 +52,8 @@
 - Also consider other **GNN python packages**.
 - Do **external validation** on the Palmes dataset for all models. (could maybe be done during hyperparameter tuning)
 - If you are satisfied with the current graph structure look into **hyperparameter tuning** 
-- For Pieter combine 
-- If there is a way to take half of the Palmes measurements into the graph structure
+- For Pieter Optional: try multiscale graphs where aggregation happens based on **road types**.
+- Is there is a way to take 'half' of the **Palmes measurements** into the graph structure (for training)
 
 ### **Feedback for Pieter**
 -
