@@ -6,7 +6,8 @@ This table helps track and compare results between team members for each graph c
 |-------------|--------------------|------------|----------|----------|-----------|------|------|----------|
 |Baseline|50m seg + Mean Imputation|GCN|3|200|0.72|6.17|8.65|none|
 |Baseline|50m seg + Mean Imputation|GAT|3|200|0.75|5.86|8.26|none|
-|Pieter|MultiRes~3.8seg|GAT|3|200|0.81|5.13|7.42|none|
+|Pieter|MultiRes~3.8seg|GCN|3|200|0.77|5.55|7.95|none|
+|Pieter|MultiRes~3.8seg|GAT|3|200|0.80|5.20|7.50|none|
 |             |                    |            |          |          |           |      |      |          |
 |             |                    |            |          |          |           |      |      |          |
 |             |                    |            |          |          |           |      |      |          |
