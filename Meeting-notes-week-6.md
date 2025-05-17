@@ -10,14 +10,14 @@
 
 ### **General Notes**
 - Check the **unit for NO2d** data. Is it the same as in the research of the supervisors?
-- Should we use a **mask for the missing values** instead of mean imputation + dropping?
-- What is the effect of the current **imputation function** on performance? Should imputation be increased to include longer chains?
+- Should we use a **mask for the missing values** instead of mean imputation + dropping? ✅
+- What is the effect of the current **imputation function** on performance? Should imputation be increased to include longer chains? ✅
 - Put the created Colab **notebooks** on Github as well.
 - Fill in the [[Scoreboard]] page to **document results**.
-- Try the **cross validation** to see if there is overfitting.
-- Think about bias, **overfitting** and look at ways to prevent these.
+- Try the **cross validation** to see if there is overfitting. ✅
+- Think about bias, **overfitting** and look at ways to prevent these. ✅
 - Also consider other **GNN python packages**.
-- Do **external validation** on the Palmes dataset for all models. (could maybe be done during hyperparameter tuning)
+- Do **external validation** on the Palmes dataset for all models. (could maybe be done during hyperparameter tuning) ✅
 - If you are satisfied with the current graph structure look into **hyperparameter tuning** 
 - Is there is a way to take 'half' of the **Palmes measurements** into the graph structure (for training)
 
@@ -32,6 +32,7 @@
 ---
 
 ## 🗒️ Progress since last meeting
+
 
 ### **Pieter**
 - ...
