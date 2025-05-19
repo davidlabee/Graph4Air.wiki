@@ -1,58 +1,68 @@
-# Theoretical Foundations for Feature-Similarity Edge Augmentation in Road-Segment Graphs
 
-Below we summarize four key principles—drawn from network science and GNN theory—that justify adding carefully selected “long-range” edges to your road-segment graph, together with concrete strategies and supporting references in APA format.
+# Graph Augmentation for Road Network GNNs
 
----
+In dense urban settings like Amsterdam, road networks are primarily local: most nodes (road segments) are only connected to immediate neighbors. This leads to **long-range information bottlenecks** in Graph Neural Networks (GNNs). To address this, we developed a **feature-similarity-based augmentation** pipeline that adds **semantic shortcut edges**—i.e., connections between distant but similar locations. This reduces the number of hops required for relevant information to propagate through the graph.
 
-## 1. Small-World Connectivity  
-Real-world street networks exhibit **high clustering** and **short average path lengths**, the hallmarks of small-world graphs (Watts & Strogatz, 1998). Embedding a sparse set of “shortcut” edges between distant but functionally similar segments (e.g., two busy arterials) reduces graph diameter and lets GNN message-passing propagate information across the city in fewer hops—improving both convergence speed and representational capacity.  
+## Motivation
 
-*(Watts & Strogatz, 1998)*  
+This approach is based on the **homophily principle**: nodes that are similar in features often share target values (e.g., NO₂ concentration). By connecting functionally analogous road segments (e.g., two residential roads with similar traffic), the GNN can learn shared patterns more effectively—leading to improved predictive performance.
 
----
+## Conceptual Pipeline
 
-## 2. Mitigating Over-Squashing & Over-Smoothing  
-Message-passing GNNs suffer from two intertwined pathologies:  
-- **Over-squashing**: Distant information gets “bottlenecked” through narrow graph cuts, limiting long-range dependencies (Topping et al., 2022; Alon & Yahav, 2021).  
-- **Over-smoothing**: Excessive connectivity causes node embeddings to become indistinguishable with depth (Giraldo et al., 2022).  
+1. **Group nodes** by urban function (e.g. industrial, natural, traffic-heavy).
+2. For each group:
+   - Select top nodes by intensity (e.g. highest industrial area proportion).
+   - Extract **feature vectors** for each node.
+   - Run **cosine-based kNN** to find semantically similar nodes.
+3. **Filter edges** using the following:
+   - Euclidean distance ≥ `min_dist` and ≤ `max_dist`
+   - Graph-hop distance > `hop_thresh`
+   - Not on same road (`ROAD_FID`)
+   - Not already connected
+   - Per-node and global caps
+4. **Add to graph**: All accepted edges are added to the original road topology as **virtual edges** labeled `feature_sim`.
 
-**Strategy**: Use **curvature-based rewiring** to add edges across negatively curved (bottleneck) edges—relieving over-squashing without flooding the graph (Topping et al., 2022)—and verify that your **spectral gap** remains large enough to avoid oversmoothing (Giraldo et al., 2022).  
+## Efficiency
 
-*(Alon & Yahav, 2021; Topping et al., 2022; Giraldo et al., 2022)*  
+- kNN in feature space is computed using `sklearn.neighbors.NearestNeighbors` (cosine metric), which is efficient and scalable to large graphs (~50k nodes).
+- Graph shortest-paths are queried only locally (≤ hop_thresh).
+- Total complexity is sub-quadratic due to sparse candidate generation and pruning.
 
----
+## Results
 
-## 3. Spectral-Gap & Expander-Graph Augmentation  
-Graphs with a larger **Laplacian spectral gap** mix information more rapidly and resist bottlenecks. Rewiring algorithms that increase this gap (e.g., expander-like edge additions) improve GNN expressivity on long-range tasks (Giraldo et al., 2022). However, naive expander construction can be costly; instead, target **top percentile** feature-similar pairs to achieve a similar “shortcut” effect with minimal overhead.  
+Using grid search over augmentation parameters:
+- Best GCN: RMSE ≈ 8.48, R² ≈ 0.524
+- Best GAT: RMSE ≈ 8.08, R² ≈ 0.567
+- Best parameters: neighbors=500, sim_thresh=0.995, hop_thresh=4, max_dist=4000, per_node_cap=2
 
-*(Giraldo et al., 2022)*  
+This confirms long-range, high-similarity connections improve performance.
 
----
+## Best Performing Results (Top 10 by GCN RMSE)
 
-## 4. Manifold-Based / Feature-Similarity Edges  
-When nodes carry rich attributes (traffic counts, land-use, population, emissions), the **feature manifold** defines a latent graph where functionally analogous segments are neighbors. Practical strategies include:  
-1. **Percentile-Thresholding**: Connect only the top \(p\%\) most similar non-adjacent pairs in cosine space (e.g., 99.5th percentile yields a ~5–15% edge boost) (Zhao et al., 2023).  
-2. **Adaptive Augmentation**: Dynamically inject edges based on confidence or learned affinities (Wu et al., 2022).  
-3. **Commute-Time / Resistance Rewiring**: Add edges that minimize effective resistance between distant nodes, as discussed in graph augmentation surveys (Ding et al., 2022; Zhao et al., 2023).  
+| Rank | Neighbors | Max Dist (m) | Hop Thresh | Max Edges | Cap/Node | GCN RMSE | GCN R² | GAT RMSE | GAT R² |
+|------|-----------|--------------|------------|-----------|-----------|----------|--------|----------|--------|
+| 1 | 500.0 | 4000 | 4.0 | 1000.0 | 2.0 | 8.48 | 0.524 | 8.08 | 0.567 |
+| 2 | 500.0 | 2000 | 4.0 | 1000.0 | 2.0 | 8.61 | 0.509 | 8.23 | 0.552 |
+| 3 | 500.0 | 2000 | 4.0 | 2000.0 | 2.0 | 8.65 | 0.491 | 8.09 | 0.554 |
+| 4 | 1000.0 | 2000 | 4.0 | 1000.0 | 2.0 | 8.66 | 0.511 | 8.23 | 0.559 |
+| 5 | 500.0 | 1000 | 4.0 | 1000.0 | 2.0 | 8.72 | 0.506 | 8.29 | 0.554 |
+| 6 | 1000.0 | 4000 | 4.0 | 1000.0 | 2.0 | 8.74 | 0.490 | 8.08 | 0.564 |
+| 7 | 500.0 | 8000 | 4.0 | 1000.0 | 2.0 | 8.74 | 0.517 | 8.31 | 0.564 |
+| 8 | 500.0 | 1000 | 4.0 | 2000.0 | 2.0 | 8.75 | 0.503 | 8.19 | 0.565 |
+| 9 | 1000.0 | 8000 | 4.0 | 1000.0 | 2.0 | 8.76 | 0.508 | 8.21 | 0.568 |
+| 10 | 1000.0 | 2000 | 4.0 | 2000.0 | 2.0 | 8.81 | 0.495 | 8.17 | 0.565 |
 
-This yields a sparse “small-world” overlay grounded in real features—avoiding over-densification while capturing global functional patterns.  
 
-*(Zhao et al., 2023; Ding et al., 2022; Wu et al., 2022)*  
+## Literature Support
 
----
+- **Homophily**: Similar nodes should be connected. (McPherson et al., 2001)
+- **Over-squashing relief**: Alleviate information bottlenecks. (Alon & Yahav, 2021)
+- **Sparse, semantic augmentation** improves performance and avoids over-smoothing. (Topping et al., 2022; Giraldo et al., 2022)
+- **Practical GNN augmentation** in real cities. (Do et al., 2020; Geng et al., 2019; Ma et al., 2024)
 
-# References  
+## Output Files
 
-Alon, U., & Yahav, E. (2021). On the bottleneck of graph neural networks and its practical implications. *International Conference on Learning Representations (ICLR)*.  
-
-Ding, K., Xu, Z., Tong, H., & Liu, H. (2022). Data augmentation for deep graph learning: A survey. *arXiv preprint arXiv:2202.08235*.  
-
-Giraldo, J. H., Skianis, K., Bouwmans, T., & Malliaros, F. D. (2022). On the trade-off between over-smoothing and over-squashing in deep graph neural networks. *arXiv preprint arXiv:2212.02374*.  
-
-Topping, J., Di Giovanni, F., Chamberlain, B. P., Dong, X., & Bronstein, M. M. (2022). Understanding over-squashing and bottlenecks on graphs via curvature. *International Conference on Learning Representations (ICLR)*.  
-
-Watts, D. J., & Strogatz, S. H. (1998). Collective dynamics of “small-world” networks. *Nature, 393*(6684), 440–442.  
-
-Wu, L., Lin, H., Huang, Y., & Li, S. Z. (2022). Knowledge distillation improves graph structure augmentation for graph neural networks. *Advances in Neural Information Processing Systems, 35*, 24785–24797.  
-
-Zhao, T., Jin, W., Liu, Y., Wang, Y., Liu, G., Günnemann, S., Shah, N., & Jiang, M. (2023). Graph data augmentation for graph machine learning: A survey. *IEEE Data Engineering Bulletin*.  
+- `grid_search_results.csv`: all metrics
+- `final_params.json`: best parameters
+- `road_segments_with_predictions.geojson`: GCN & GAT predictions
+- `palmes_external_validation.geojson`: external NO₂ validation
