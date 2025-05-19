@@ -39,9 +39,9 @@
 - ...
 
 ### **David**
-- Completed and documented the [David's Graph Design](./David's%20Graph%20Design.md) wiki page, which explains the semantic edge augmentation method in detail, including full implementation, parameter tuning, and theoretical motivation.
-- Finished the [Potentially handling outliers](./Potentially%20handling%20outliers.md) wiki page, describing how local residuals are used to detect and optionally exclude outlier NO₂ measurements.
-- Finalized the [Palmes validation](./Palmes%20validation.md) wiki page, which covers the spatial matching and validation of predictions against Palmes tubes NO₂ data across Amsterdam.
+- Completed and documented the [David's Graph Design](https://github.com/davidlabee/Graph4Air/wiki/David%27s-Graph-Design) wiki page, which explains the semantic edge augmentation method in detail, including full implementation, parameter tuning, and theoretical motivation.
+- Finished the [Potentially handling outliers](https://github.com/davidlabee/Graph4Air/wiki/Potentially-handling-outliers) wiki page, describing how local residuals are used to detect and optionally exclude outlier NO₂ measurements.
+- Finalized the [Palmes validation](https://github.com/davidlabee/Graph4Air/wiki/Palmes-validation) wiki page, which covers the spatial matching and validation of predictions against Palmes tubes NO₂ data across Amsterdam.
 - Uploaded all core graph augmentation, model training, and evaluation code to GitHub.
 - Refined the **graph augmentation literature** page with new structure and combined theoretical and applied references.
 ---
