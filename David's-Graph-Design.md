@@ -52,6 +52,8 @@ This confirms long-range, high-similarity connections improve performance.
 | 9 | 1000.0 | 8000 | 4.0 | 1000.0 | 2.0 | 8.76 | 0.508 | 8.21 | 0.568 |
 | 10 | 1000.0 | 2000 | 4.0 | 2000.0 | 2.0 | 8.81 | 0.495 | 8.17 | 0.565 |
 
+## Visual of the newly added edges in Amsterdam
+<img width="669" alt="image" src="https://github.com/user-attachments/assets/1839c605-454d-4440-b81c-5b7b5c78290c" />
 
 ## Literature Support
 
