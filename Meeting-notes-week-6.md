@@ -34,9 +34,11 @@
 ## 🗒️ Progress since last meeting
 
 ### **Pieter**
-- ...
-- ...
-- ...
+- Implementednew method of using a **mask for the missing values** instead of mean imputation + dropping. --> [[]]
+- What is the effect of the current **imputation function** on performance? --> [[]]
+- Implemented **k-fold cross validation**. --> [[]]
+- Thought about bias, **overfitting**.
+- 
 
 ### **David**
 - Completed and documented the [David's Graph Design](https://github.com/davidlabee/Graph4Air/wiki/David%27s-Graph-Design) wiki page, which explains the semantic edge augmentation method in detail, including full implementation, parameter tuning, and theoretical motivation.
