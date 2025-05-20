@@ -110,20 +110,16 @@ outliers = detect_outliers(
 
 We evaluated performance using the same data, models, and architecture, but once **with outliers kept** and once **with them masked**.
 
-### GCN Results
-
-| Model           | Internal Pearson | Internal RMSE | Internal MAE | External RMSE | External MAE | External R² | External Pearson |
-|----------------|------------------|---------------|--------------|----------------|--------------|-------------|------------------|
-| With outliers  | 0.72             | 8.67          | 6.20         | 5.72           | 4.33         | 0.18        | 0.74             |
-| Without outliers| 0.75            | 7.73          | 5.65         | 5.21           | 4.16         | 0.32        | 0.74             |
-
-### GAT Results
-
-| Model           | Internal Pearson | Internal RMSE | Internal MAE | External RMSE | External MAE | External R² | External Pearson |
-|----------------|------------------|---------------|--------------|----------------|--------------|-------------|------------------|
-| With outliers  | 0.74             | 8.35          | 5.94         | 5.72           | 4.33         | 0.18        | 0.74             |
-| Without outliers| 0.78            | 7.34          | 5.33         | 5.21           | 4.16         | 0.32        | 0.74             |
-
+| Model                | Outliers | Validation Type     | Pearson | RMSE  | MAE   | R²   |
+|---------------------|----------|---------------------|---------|-------|-------|------|
+| **GCN**             | Yes      | Internal (80/20)    | 0.72    | 8.67  | 6.20  | —    |
+|                     | Yes      | External (83 pts)   | 0.74    | 5.72  | 4.33  | 0.18 |
+| **GCN**             | No       | Internal (80/20)    | 0.75    | 7.73  | 5.65  | —    |
+|                     | No       | External (83 pts)   | 0.74    | 5.21  | 4.16  | 0.32 |
+| **GAT**             | Yes      | Internal (80/20)    | 0.74    | 8.35  | 5.94  | —    |
+|                     | Yes      | External (83 pts)   | 0.74    | 5.72  | 4.33  | 0.18 |
+| **GAT**             | No       | Internal (80/20)    | 0.78    | 7.34  | 5.33  | —    |
+|                     | No       | External (83 pts)   | 0.74    | 5.21  | 4.16  | 0.32 |
 ## Visual Comparison (GAT)
 
 ### With Outliers
