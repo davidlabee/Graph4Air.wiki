@@ -3,6 +3,8 @@
 This table helps track and compare results between team members for each graph construction and model configuration. Please fill in the results as you test new combinations. Metrics are displayed as (Int/Ext) for internal and external validation.
 
 
+NEEDS UPDATING: (old results below)
+
 Contributor | Graph | Model | Layers | Epochs | Pearson | MAE | RMSE | R² | Map
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Baseline | original 50m  | GCN | 3 | 200 | 0.71 / | 6.22 / | 8.68 / | 0.51 / | none
