@@ -101,6 +101,10 @@ outliers = detect_outliers(
     plot=True
 )
 ```
+## Visual of the selected nodes marked as outliers
+<img width="721" alt="image" src="https://github.com/user-attachments/assets/0efb76d4-7aae-49d0-b021-c95797d301e6" />
+
+
 
 ## Testing Results
 
