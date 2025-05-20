@@ -124,11 +124,10 @@ We evaluated performance using the same data, models, and architecture, but once
 
 ### With Outliers
 
-![GAT with outliers](E5F770F0-C344-46CB-A66E-1F218044DA3F.png)
+![GAT with outliers](https://github.com/user-attachments/assets/c9ec4bbd-c7bd-4946-ab43-bb30709cefe2)
 
 ### Without Outliers
-
-![GAT without outliers](C3ABFE40-2804-445D-B5FE-B78DBF88E27E.png)
+![GAT without outliers](https://github.com/user-attachments/assets/fc34be44-b798-468e-97b7-19fdcfbb5647)
 
 ## Conclusion
 
