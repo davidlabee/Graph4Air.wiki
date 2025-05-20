@@ -1,8 +1,6 @@
 <html>
 <body>
 
-<hr>
-<h2>Transductive vs Inductive Learning in Graph Neural Networks (GNNs)</h2>
 <p>
 Understanding the distinction between <strong>transductive</strong> and <strong>inductive</strong> learning is essential when designing experiments and evaluating generalization strategies in Graph Neural Networks (GNNs).
 </p>
