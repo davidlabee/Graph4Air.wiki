@@ -17,10 +17,12 @@ Masking Strategy | What It Does | Purpose
 -- | -- | --
 Target Masking Only | loss is computed only on train_mask nodes | Prevents label leakage, but does not stop test info leaking via neighbors
 Feature Masking of Test Nodes | Set test nodes’ features to 0 (or another neutral value) during training | Prevents test nodes from sending meaningful info during aggregation
-Edge Masking (optional) | Remove edges connected to test nodes during training | More strict; prevents any message passing from/to test nodes
 
 </body></html><!--EndFragment-->
-</body>
-</html>
+
+The goal is purely interpolation (predicting missing values inside a single graph), then yes — Target Masking Only is a common and acceptable practice.
+But it’s only fair if you acknowledge that some leakage is allowed by design and your goal is not to test out-of-sample generalization.
+
+
 </body>
 </html>
