@@ -15,7 +15,7 @@ Inductive Learning | The GNN is trained on one or more graphs and evaluated on c
 <!--StartFragment--><html><head></head><body>
 Masking Strategy | What It Does | Purpose
 -- | -- | --
-Target Masking Only | loss_fn is computed only on train_mask nodes | Prevents label leakage, but does not stop test info leaking via neighbors
+Target Masking Only | loss is computed only on train_mask nodes | Prevents label leakage, but does not stop test info leaking via neighbors
 Feature Masking of Test Nodes | Set test nodes’ features to 0 (or another neutral value) during training | Prevents test nodes from sending meaningful info during aggregation
 Edge Masking (optional) | Remove edges connected to test nodes during training | More strict; prevents any message passing from/to test nodes
 
