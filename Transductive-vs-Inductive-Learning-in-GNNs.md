@@ -11,17 +11,6 @@ Term | Description
 Transductive Learning | The GNN sees the entire graph (nodes and edges) during training. It only uses labels for a subset of the nodes and predicts on the unlabeled nodes in the same graph.
 Inductive Learning | The GNN is trained on one or more graphs and evaluated on completely unseen graphs or subgraphs. No test node or its edges are seen during training.
 
-
-<hr>
-
-<h3>🔍 Definitions</h3>
-
-Term | Description
--- | --
-Transductive Learning | The GNN sees the entire graph (all nodes and edges) during training. It only uses labels for a subset of nodes and predicts labels for unlabeled nodes in the same graph.
-Inductive Learning | The GNN is trained on one or more graphs and then evaluated on completely unseen graphs or subgraphs. The model never sees the test nodes or their edges during training.
-
-
 <hr>
 <h3>✅ Recommended Practice in Transductive K-Fold GNNs</h3>
 <p>To properly evaluate GNNs in a transductive setting (like node-wise K-Fold CV):</p>
