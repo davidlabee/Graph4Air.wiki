@@ -37,8 +37,8 @@
 - Implemented new method of using a **mask for the missing values** instead of mean imputation + dropping.
 - What is the effect of the current **imputation function** on performance? --> [[Scoreboard]]
 - Implemented **k-fold cross validation**. --> (show notebook)
-- Thought about bias, **overfitting**. --> [[Transductive vs Inductive Learning in GNNs]]
-
+- Thought about bias, **overfitting**. --> [[Bias and Overfitting in Road‐Network GNNs]]
+- More on transductive vs inductive learning for GNN-->  [[Transductive vs Inductive Learning in GNNs]]
 ### **David**
 - Completed and documented the [David's Graph Design](https://github.com/davidlabee/Graph4Air/wiki/David%27s-Graph-Design) wiki page, which explains the semantic edge augmentation method in detail, including full implementation, parameter tuning, and theoretical motivation.
 - Finished the [Potentially handling outliers](https://github.com/davidlabee/Graph4Air/wiki/Potentially-handling-outliers) wiki page, describing how local residuals are used to detect and optionally exclude outlier NO₂ measurements.
