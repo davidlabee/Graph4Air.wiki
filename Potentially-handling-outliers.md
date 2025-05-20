@@ -11,11 +11,12 @@ Mobile sensors occasionally record **extremely high NO₂ spikes**, e.g. passing
 2. **Residual = actual - neighbor_mean**
 3. **Compute MAD** (Median Absolute Deviation) of residuals
 4. **Flag as outlier if**:
-   \[
-   |x_i - 	ext{median}| > k 	imes 	ext{MAD}
-   \]
-   where k is group-dependent (e.g., highways = 9, local roads = 5)
 
+   $$
+   |x_i - \text{median}| > k \times \text{MAD}
+   $$
+
+   where *k* is group-dependent (e.g., highways = 9, local roads = 5).
 ## Example
 
 ```python
