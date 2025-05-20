@@ -8,8 +8,3 @@ Contributor | Graph | Model | Layers | Epochs | Pearson | MAE | RMSE | R² | Map
 Baseline | original 50m  | GCN | 3 | 200 | 0.71 / | 6.22 / | 8.68 / | 0.51 / | none
 Baseline | original 50m  | GAT | 3 | 200 | 0.76 / 0.72 | 5.76 / 4.66 | 8.10 / 5.99 | 0.57 / 0.52| none
 
-
-  RMSE:    
-  MAE:     
-  R²:      
-  Pearson: 
