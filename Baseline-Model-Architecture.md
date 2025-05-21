@@ -1,77 +1,106 @@
-![image](https://github.com/user-attachments/assets/9b77bede-f43f-429a-b9e0-35396ffe2e3c)
+# 🧠 Baseline Model Architecture
 
-- `x`: Node feature matrix extracted from the GeoDataFrame (one row per segment)
-- `edge_index`: Edge list defining how nodes (segments) are connected
-- The model uses `x` and `edge_index` assuming that the row index in `x` matches the node ID in `edge_index`
+This page describes the architecture and training pipeline used for our baseline Graph Neural Network models, focusing on the prediction of NO₂ levels over a spatially connected road network.
 
-### 🧪 Step 1: Loading the data
+We implement two models:
 
-We load the road network using the GeoJSON dataset provided by our supervisors. (We use geopandas to convert the GeoJson file to a GeoDataFrame)
+* **Graph Convolutional Network (GCN)**
+* **Graph Attention Network (GAT)**
 
-### ⚙️ Step 2: Feature Scaling and Distribution Checks
+Both models are built using PyTorch Geometric and trained on a static graph of road segments. The graph construction process is described in detail on the [[Baseline Graph Design]] page.
 
-We prepare our input features:
+---
 
-- Standardize the feature values using `StandardScaler` to ensure zero mean and unit variance,
-- Plot histograms of the scaled features and the target variable (NO₂),
-- This helps verify the data quality and prepares it for neural network training.
+## 🧪 Step 1: Loading the Data
 
-***
+We begin by loading the GeoJSON dataset using `geopandas` to create a GeoDataFrame. This includes road segment geometries and attributes used for feature extraction and modeling. We also load the corresponding Baseline Graph which was created in an earlier step.
 
-### 🧱 Step 3: Graph Construction for PyTorch Geometric
+---
 
-Next, we turn the road network into a graph suitable for training GNNs:
+## ⚙️ Step 2: Feature Scaling and Quality Checks
 
-- **Nodes**: each road segment,
-- **Edges**: created between segments that touch each other,
-- **Node Features**: scaled attributes like traffic,
-- **Target**: NO₂ level for each segment.
+Before modeling standardize all input features using `StandardScaler` (zero mean, unit variance),
 
-We also impute some of the **missing values**
- - We handle missing target values by identifying connected chains of missing nodes, imputing short(<=3) chains using the mean of neighboring known values, and dropping larger disconnected regions. This we will be training/testing our model on the imputed nodes but **not on the dropped nodes**.
 
-We convert everything into PyTorch Geometric’s `Data` format and create a **train-test split** at the node level:
-- 80% of nodes are used for training,
-- 20% are held out for testing model generalization.
+---
 
-This setup allows us to train GNNs that learn from the graph structure.
+## 🔄 Step 3: Train / Validation / Test Splits
 
-***
+To ensure robust model development, we split the data as follows:
 
-### 🧠 Step 4: Baseline 1 - GCN Model
+* **85% of nodes** are used for model development (training + validation),
+* **15% of nodes** are held out as a test set for final performance evaluation.
 
-We define and train a **Graph Convolutional Network (GCN)**:
+Inside the 85% training portion:
 
-- It uses three GCN layers to propagate information through the graph,
-- Trains over 200 epochs on training nodes,
-- Evaluation is done using MSE and R² on test nodes only,
-- The model’s performance is visualized using:
-  - Loss curves (train vs. validation),
-  - Scatter plot of predicted vs. actual NO₂ levels,
-  - Spatial maps of predicted NO₂ levels across the network.
+* We apply **5-fold cross-validation** to simulate unseen data,
+* One fold is used for validation; four folds for training,
+* This helps tune hyperparameters and monitor for overfitting.
 
-Importantly, after evaluation, we apply the model to all nodes, not just test nodes. (Even though evaluation metrics only use test data.)
+---
 
-***
+## 🧠 Step 4: GNN Architectures
 
-### 🧠 Step 5: Baseline 2 - GAT Model
+### GCN (Baseline 1)
 
-We then explore a more powerful model — the **Graph Attention Network (GAT)**:
+* A 3-layer Graph Convolutional Network (`GCNConv`),
+* Uses ReLU activations, dropout for regularization,
+* Trains over 200 epochs with early stopping (optional),
+* Evaluated using MSE and R² on validation and test sets.
 
-- Uses attention mechanisms to weigh neighbor contributions,
-- Has three GATConv layers with multi-head attention,
-- Follows the same training, evaluation, and visualization flow as the GCN.
+### GAT (Baseline 2)
 
-The goal is to compare whether GAT better captures complex spatial patterns in NO₂ distribution compared to GCN.
+* A 3-layer Graph Attention Network (`GATConv`) with multi-head attention,
+* Uses the same pipeline and training configuration as GCN,
+* Designed to capture spatial heterogeneity via learned attention weights.
 
-***
+---
 
-### 🧪 Step 6: Visualizing Predictions and Errors
+## 🎯 Step 5: Hyperparameter Tuning
 
-Finally, we generate **geospatial visualizations**:
+We perform grid search over the following parameters:
 
-* Maps of actual vs predicted NO₂ values across the road network,
-* Error maps using a diverging color scale (red = overprediction, blue = underprediction),
-* These maps offer a powerful way to interpret model quality spatially and identify hotspots
+* Hidden layer size (e.g., 16, 32, 64),
+* Learning rate (e.g., 0.001, 0.005, 0.01),
+* Dropout rate (e.g., 0.2, 0.4, 0.6),
+* Number of attention heads (for GAT only)
 
-***
+The optimal configuration is selected based on average validation performance across the k-fold splits.
+
+---
+
+## 🧪 Step 6: External Validation with Palmes Tubes
+
+For external validation, we use NO₂ measurements from **Palmes tubes**:
+
+* Tube locations are manually matched to road segments in the graph, see [[Tubes Validation]],
+* We compare our predictions for these matched road segments to the NO₂ values for these tubes,
+* This external set is **not used** during training or tuning.
+
+This setup provides a second, realistic benchmark for generalization.
+
+---
+
+## 📉 Step 7: Loss Function and Metrics
+
+The models are trained to minimize:
+
+* **Loss**: Mean Squared Error (MSE)
+
+We report the following evaluation metrics:
+
+* **R² (coefficient of determination)**
+* **Pearson correlation coefficient (ρ)**
+* **Mean Absolute Error (MAE)**
+* **Root Mean Squared Error (RMSE)**
+
+---
+
+## ⚙️ Step 8: Training Notes
+
+* Training is done using the **Adam optimizer**,
+* Batch processing is not required due to full-graph training,
+* If `cuda` is available, training is done on GPU,
+* Final internal validation model is re-trained on **all training + validation nodes** before testing.
+* Final full model is re-trained on **all training + validation + test nodes** before creating the road segments NO₂ map. 
+
