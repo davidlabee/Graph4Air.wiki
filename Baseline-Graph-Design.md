@@ -13,9 +13,6 @@
 <li>
 <p>Contextual features (e.g., segment length, road type)</p>
 </li>
-<li>
-<p>Temporal aggregation (if applicable)</p>
-</li>
 </ul>
 <hr>
 <h2>🔗 Edge Construction</h2>
