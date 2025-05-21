@@ -1,5 +1,3 @@
-# 🧠 Baseline Model Architecture
-
 This page describes the architecture and training pipeline used for our baseline Graph Neural Network models, focusing on the prediction of NO₂ levels over a spatially connected road network.
 
 We implement two models:
