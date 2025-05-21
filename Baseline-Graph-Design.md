@@ -11,7 +11,7 @@
 <p>Pollution features (e.g., average NO₂ level)</p>
 </li>
 <li>
-<p>Contextual features (e.g., segment length, road type)</p>
+<p>Contextual features (e.g., road type, traffic intensity)</p>
 </li>
 </ul>
 <hr>
