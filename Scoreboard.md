@@ -4,5 +4,5 @@ This table helps track and compare results between team members for each graph c
 
 Contributor | Graph | Model | Layers | Epochs | Pearson | MAE | RMSE | R² | Map
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Baseline | original 50m  | GCN | 3 | 200 | 0.71 / 0.73 | 6.20 / 4.53 | 8.67 / 5.86 | 0.51 / 0.53 | none
-Baseline | original 50m  | GAT | 3 | 200 | 0.75 / 0.73 | 5.78 / 4.70 | 8.14 / 5.86 | 0.57 / 0.53| none
+Baseline | original 50m  | GCN | 3 | 200 | 0.71 / 0.75 | 6.08 / 4.57 | 8.51 / 5.71 | 0.50 / 0.56 | none
+Baseline | original 50m  | GAT | 3 | 200 | 0.73 / 0.74 | 5.93 / 4.65 | 8.30 / 5.65 | 0.53 / 0.54| none
