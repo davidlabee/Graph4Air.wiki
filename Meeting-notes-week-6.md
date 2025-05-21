@@ -51,13 +51,13 @@
 
 ### **General Notes**
 - No need for outlier removal. We can try it during training but when comparing to other results, the dataset has to be identical. 
-- ...
+- Get started on hyperparameter tuning. It can take a long time. Send a mail to Zhendong with request for access to the cpu cores.
 - ...
 
 ### **Feedback for Pieter**
-- ...
-- ...
-- ...
+- In the thesis, explain also the physical reasons for choosing a multi-resolution model.
+- Continue working on coarsening method but don't make it to difficult.
+- Share the results from the multi-resolution model. Does it improve the baselines?
 
 ### **Feedback for David**
 - ...
@@ -66,4 +66,4 @@
 
 ---
 
-**Next Meeting:** TBD 
+**Next Meeting:** Tuesday 27th of May, 13:00 (Online on Teams)
