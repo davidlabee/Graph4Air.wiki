@@ -43,11 +43,6 @@ Number of Nodes | ?
 Number of Edges | ?
 Average Node Degree | ?
 Largest Connected Component | ?% of nodes
-
-
-<blockquote>
-<p><em>Note: Values are indicative and based on a representative city dataset.</em></p>
-</blockquote>
 <hr>
 <h2>📌 Design Rationale</h2>
 <p>The baseline design prioritizes <strong>real-world interpretability</strong> and <strong>data fidelity</strong>:</p>
