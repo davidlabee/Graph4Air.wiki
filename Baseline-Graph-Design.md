@@ -8,7 +8,7 @@
 <p>Each node is associated with:</p>
 <ul>
 <li>
-<p>Pollution features (e.g., average NO₂ level)</p>
+<p>Pollution feature (Average NO₂ level)</p>
 </li>
 <li>
 <p>Contextual features (e.g., road type, traffic intensity)</p>
