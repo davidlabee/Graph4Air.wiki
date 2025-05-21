@@ -1,6 +1,6 @@
 # GNN Experiment Scoreboard
 
-This table helps track and compare results between team members for each graph construction and model configuration. Please fill in the results as you test new combinations. Metrics are displayed as (Int/Ext) for internal and external validation.
+This table helps track and compare results between team members for each graph construction and model configuration. Please fill in the results as you test new combinations. Metrics are displayed for internal and external validation.
 
 ## Comparison to Data-Only
 
