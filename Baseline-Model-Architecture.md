@@ -71,7 +71,7 @@ The optimal configuration is selected based on average validation performance ac
 
 For external validation, we use NO₂ measurements from **Palmes tubes**:
 
-* Tube locations are manually matched to road segments in the graph, see [[Tubes Validation]],
+* Tube locations are manually matched to road segments in the graph, see [[Palmes validation]],
 * We compare our predictions for these matched road segments to the NO₂ values for these tubes,
 * This external set is **not used** during training or tuning.
 
