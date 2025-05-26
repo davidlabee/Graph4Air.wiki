@@ -16,6 +16,7 @@
   - [[Bias and Overfitting in Road‐Network GNNs]]
   - [[Baseline Model Architecture]]
   - [[Definitive Model Architecture]]
+  - [[David's Model hyperparameter tuning]]
 - [[Evaluation & Visualization]]
   - [[Palmes validation]]
 - [[Scoreboard]]
