@@ -8,6 +8,7 @@
 - [[Graph Construction Methods]]
   - [[Baseline Graph Design]]
   - [[David's Graph Design]]
+  - [[David's most optimal parameter search]]
   - [[Pieter's Graph Design]]
 - [[Model Architecture]]
   - [[Thinking about the Model Architecture]]
