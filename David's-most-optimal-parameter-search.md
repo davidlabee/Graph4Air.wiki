@@ -112,7 +112,9 @@ We ran a total of **100 trials per model**, each with a unique combination of gr
 
 We visualized all 200 trials across both models. The plot below shows RMSE per trial. You can see that while GAT generally outperforms GCN, both models achieve stable and competitive results across various configurations.
 
-![RMSE Over Trials](![image](https://github.com/user-attachments/assets/b15cf067-9694-4f42-a871-61b9dbdfeedf))
+![RMSE Over Trials]
+![image](https://github.com/user-attachments/assets/1ce3c434-d386-4818-9477-25fadb754dda)
+
 
 ---
 
