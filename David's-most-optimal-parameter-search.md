@@ -84,22 +84,42 @@ This makes Optuna efficient for exploring large, high-dimensional spaces with li
 
 ---
 
-## 🏆 Results Summary
+## Results of Hyperparameter Search
 
-Trials were run for both models with 50 iterations each. After tuning:
+We ran a total of **100 trials per model**, each with a unique combination of graph augmentation parameters. The score in the table below represents the **RMSE** on the test set for that trial (lower is better).
 
-- Best **GCN** and **GAT** parameter sets were selected.
-- External validation was done against Palmes tubes.
-- Final models were trained and predictions were saved in a GeoJSON.
+### 🔍 Top 5 GCN Trials
+| Trial | RMSE  | top_n | neighbors | sim_thresh | min_dist | max_dist | hop_thresh | max_edges | per_node_cap |
+|-------|-------|--------|-----------|-------------|-----------|------------|--------------|-------------|----------------|
+| 16    | 9.58  | 1000   | 120       | 0.9888      | 197       | 1152       | 5            | 3000        | 4              |
+| 6     | 9.59  | 1000   | 50        | 0.9543      | 82        | 2980       | 2            | 3000        | 6              |
+| 0     | 9.62  | 500    | 70        | 0.9806      | 297       | 1783       | 4            | 2000        | 4              |
+| 87    | 9.62  | 1000   | 170       | 0.9906      | 462       | 1173       | 3            | 3000        | 5              |
+| 98    | 9.62  | 1000   | 30        | 0.9477      | 482       | 2689       | 3            | 2000        | 4              |
 
-Check the [optuna_trials_with_model.csv](optuna_trials_with_model.csv) file for detailed trial results.
+### 🔍 Top 5 GAT Trials
+| Trial | RMSE  | top_n | neighbors | sim_thresh | min_dist | max_dist | hop_thresh | max_edges | per_node_cap |
+|-------|-------|--------|-----------|-------------|-----------|------------|--------------|-------------|----------------|
+| 40    | 9.40  | 1000   | 40        | 0.9173      | 187       | 1870       | 3            | 3000        | 7              |
+| 33    | 9.40  | 1000   | 60        | 0.9470      | 332       | 2315       | 3            | 2500        | 3              |
+| 37    | 9.40  | 1000   | 180       | 0.9834      | 167       | 1583       | 4            | 4500        | 2              |
+| 44    | 9.42  | 1000   | 90        | 0.9932      | 180       | 1340       | 2            | 2000        | 7              |
+| 25    | 9.42  | 1000   | 130       | 0.9215      | 464       | 1592       | 5            | 5000        | 8              |
 
 ---
 
-## ✅ Output
+## Performance Visualization
 
-Final predictions for `NO2_pred_GCN` and `NO2_pred_GAT` were stored in:
+We visualized all 200 trials across both models. The plot below shows RMSE per trial. You can see that while GAT generally outperforms GCN, both models achieve stable and competitive results across various configurations.
 
-```
-/content/drive/MyDrive/Universiteit Utrecht/Thesis/outputs/road_segments_with_predictions_optuna.geojson
-```
+![RMSE Over Trials](![image](https://github.com/user-attachments/assets/b15cf067-9694-4f42-a871-61b9dbdfeedf))
+
+---
+
+## Conclusion
+
+- **GAT outperformed GCN** slightly, achieving the lowest RMSE of ~9.40.
+- Optuna helped efficiently navigate a large search space.
+- Outlier filtering ensured cleaner training data and more robust evaluation.
+
+---
