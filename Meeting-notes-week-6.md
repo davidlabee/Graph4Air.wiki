@@ -60,10 +60,9 @@
 - Share the results from the multi-resolution model. Does it improve the baselines?
 
 ### **Feedback for David**
-- ...
-- ...
-- ...
-
+- Apply outlier handling only on the training set, then evaluate on the original test set to ensure consistent comparisons across datasets.  
+- Leverage Zhendong’s 16 CPU cores to parallelize your hyperparameter search and efficiently find the best parameters.  
+- For external validation with the Palmes tube data, use the same R² (Pearson’s squared) metric to maintain consistency.  
 ---
 
 **Next Meeting:** Tuesday 27th of May, 13:00 (Online on Teams)
