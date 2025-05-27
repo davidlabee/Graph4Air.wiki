@@ -1,0 +1,59 @@
+# 🗓️ Meeting Notes – 6 May 2025, 14:00
+
+## 👥 Attendees
+- David  
+- Pieter  
+- Zhendong  
+- Jules  
+
+---
+
+## 🗒️ Last Meeting’s Feedback
+
+### **General Notes**
+- No need for outlier removal on the full dataset—apply it only during training and keep the test data identical for fair comparison.  
+- Get started on hyperparameter tuning; it can take a long time. Send a mail to Zhendong requesting access to his 16 CPU cores.  
+
+### **Feedback for Pieter**
+- In the thesis, explain the physical reasons for choosing a multi-resolution model.  
+- Continue refining the coarsening method, but keep it manageable.  
+- Share the results from the multi-resolution model—does it improve on the baselines?
+
+### **Feedback for David**
+- Apply outlier handling only on the training set, then evaluate on the original test set to ensure consistent comparisons.  
+- Leverage Zhendong’s 16 CPU cores to parallelize your hyperparameter search and efficiently find the best parameters.  
+- For external validation with the Palmes tube data, use the same R² (Pearson’s squared) metric to maintain consistency.  
+
+---
+
+## 🗒️ Progress
+
+### **Pieter**
+
+
+### **David**
+- Completed graph augmentation parameter search and documented results → [Most Optimal Parameter Search](https://github.com/davidlabee/Graph4Air/wiki/David%27s-most-optimal-parameter-search)  
+- Finished hyperparameter tuning for the model with documentation → [Model Hyperparameter Tuning](https://github.com/davidlabee/Graph4Air/wiki/David%27s-Model-hyperparameter-tuning)  
+
+---
+
+## 🗒️ New Meeting Notes
+
+### **David’s Updates**
+- …  
+
+### **Pieter’s Updates**
+- …  
+
+### **General Discussion**
+- …  
+
+---
+
+## 📅 Next Steps
+- **David** to …  
+- **Pieter** to …  
+- **Zhendong** to …  
+- **Group** to …  
+
+**Next Meeting:** 13 May 2025, 14:00  
