@@ -65,7 +65,9 @@ Optuna is chosen because it offers:
 
 ## 🎻 RMSE Distribution by Model
 
-![Violin Plot](violin_plot_model_rmse.png)
+![Violin Plot]
+![image](https://github.com/user-attachments/assets/fa027647-3b35-474a-bb32-62877b6ee3b6)
+
 
 ---
 
