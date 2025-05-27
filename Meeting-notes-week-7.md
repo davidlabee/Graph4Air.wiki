@@ -1,8 +1,8 @@
-# 🗓️ Meeting Notes – 6 May 2025, 14:00
+# 🗓️ Meeting Notes – 27 May 2025, 13:00
 
 ## 👥 Attendees
 - David  
-- Pieter  
+- Pieter  (online)
 - Zhendong  
 - Jules  
 
