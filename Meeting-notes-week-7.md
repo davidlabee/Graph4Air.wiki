@@ -29,7 +29,10 @@
 ## 🗒️ Progress
 
 ### **Pieter**
-
+Added new logic: 
+1. 15% test set is held out. The remaining 85% is used for 5-fold cross validation witth 80/20 train/val set splits.
+2. The model is trained once again on the entire 85% non-test set and this model gives the results for internal validation.
+3. The model is trained once again on the entire set and this model is used for external validation and visualization.
 
 ### **David**
 - Completed graph augmentation parameter search and documented results → [Most Optimal Parameter Search](https://github.com/davidlabee/Graph4Air/wiki/David%27s-most-optimal-parameter-search)  
