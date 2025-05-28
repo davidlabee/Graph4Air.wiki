@@ -49,7 +49,8 @@ Added new logic:
 - …  
 
 ### **General Discussion**
-- …  
+- Try to use a density plot instead of/in addition to the scatter plot for the results and the comparison to the palmes tubes.
+- 
 
 ---
 
