@@ -8,10 +8,14 @@ Contributor | Graph | Model | Layers | Epochs | MAE | RMSE | R² | Hyperparamete
 -- | -- | -- | -- | -- | -- | -- | -- | --
 Baseline | original 50m  | GCN | 3 | 200 | 5.74 | 8.13 | ... | 64, 0.010, 0.5
 Baseline | original 50m  | GAT | 3 | 200 | 5.45 | 7.90 | ... | 64, 0.010, 0.2
+Pieter | hierarchical-4  | GCN | 3 | 200  | 5.50 | 7.83 | 0.58 | 64, 0.010, 0.0
+Pieter | hierarchical-4  | GAT | 3 | 200  | 11.47 | 14.30 | -0.40 | 64, 0.010, 0.5
 Pieter | hierarchical-8  | GCN | 3 | 200  | 5.47 | 7.81 | 0.58 | 64, 0.010, 0.2
 Pieter | hierarchical-8  | GAT | 3 | 200  | 6.86 | 9.68 | 0.36 | 64, 0.010, 0.2
 Pieter | hierarchical-16  | GCN | 3 | 200  | 5.44 | 7.77 | 0.59 | 64, 0.010, 0.0
 Pieter | hierarchical-16  | GAT | 3 | 200  | 5.81 | 8.45 | 0.51 | 64, 0.010, 0.2
+Pieter | hierarchical-32  | GCN | 3 | 200  | 5.77 | 8.15 | 0.55 | 64, 0.010, 0.5
+Pieter | hierarchical-32  | GAT | 3 | 200  | 6.33 | 9.11 | 0.43 | 64, 0.010, 0.2
 
 
 ## Comparison to Palmes Tubes (external validation)
