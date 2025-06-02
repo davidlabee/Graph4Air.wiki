@@ -16,6 +16,8 @@ Pieter | hierarchical-16  | GCN | 3 | 200  | 5.44 | 7.77 | 0.59 | 64, 0.010, 0.0
 Pieter | hierarchical-16  | GAT | 3 | 200  | 5.81 | 8.45 | 0.51 | 64, 0.010, 0.2
 Pieter | hierarchical-32  | GCN | 3 | 200  | 5.77 | 8.15 | 0.55 | 64, 0.010, 0.5
 Pieter | hierarchical-32  | GAT | 3 | 200  | 6.33 | 9.11 | 0.43 | 64, 0.010, 0.2
+David  | graph augmentation optimised hyperparameters | GCN | 4 | 200 | 5.592 | 8.037 | 0.581 | 64,
+David  | graph augmentation optimised hyperparameters | GAT | 4 | 200 | 4.993 | 7.380 | 0.633 | 64
 
 
 ## Comparison to Palmes Tubes (external validation)
@@ -24,3 +26,6 @@ Contributor | Graph | Model | Layers | Epochs | MAE | RMSE | R² | Hyperparamete
 -- | -- | -- | -- | -- | -- | -- | -- | --
 Baseline | original 50m  | GCN | 3 | 200 | 4.21 | 5.30 | ... | 64, 0.010, 0.5
 Baseline | original 50m  | GAT | 3 | 200 | 3.71 | 4.81 | ... | 64, 0.010, 0.2
+David  | graph augmentation optimised hyperparameters | GCN | 4 | 200 | 4.06 | 5.25 | 0.60 | 64, 
+David  | graph augmentation optimised hyperparameters | GAT | 4 | 200 | 4.24 | 5.61 | 0.55 | 64
+ 
