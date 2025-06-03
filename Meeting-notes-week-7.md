@@ -43,7 +43,8 @@ Added new logic:
 ## 🗒️ New Meeting Notes
 
 ### **David’s Updates**
-- …  
+- Davids been working on hyperparameter tuning for both the graph augmentation and the GCN and GAT models
+- Results looked good, Zhendong recommended a graph which should be created for next week
 
 ### **Pieter’s Updates**
 - …  
@@ -56,9 +57,8 @@ Added new logic:
 ---
 
 ## 📅 Next Steps
-- **David** to …  
+- **David** to 
+- Create the recommended graph from Zhendong and run the hyperparameter tuning on 200 epochs
 - **Pieter** to …  
-- **Zhendong** to …  
-- **Group** to …  
 
-**Next Meeting:** 13 May 2025, 14:00  
+**Next Meeting:** 03 June 2025, 14:00  
