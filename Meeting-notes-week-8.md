@@ -45,7 +45,10 @@
 - ...
 
 ### **General Discussion**
-- …
+- adamoptimizer has maybe 0.010 implemented?
+- disconnected sets of segments can cause noise, gps inaccuracy can be the cause of the 'disconnectedness'
+
+
 
 ---
 
