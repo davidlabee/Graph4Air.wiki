@@ -15,7 +15,8 @@
 - Results looked good; Zhendong recommended a graph to be created for next week.
 
 ### **Pieter’s Updates**
-- …
+- First runs with Hierarchical(multi-resolution) model. Added results to scoreboard.
+- Went back to look at coarsening method. New implementation: Small connected components do not get a supernode.
 
 ### **General Discussion**
 - Try to use a density plot instead of/in addition to the scatter plot for results and comparison to the Palmes tubes.  
@@ -41,8 +42,7 @@
 - …
 
 ### **Pieter’s Updates**
-- First runs with Hierarchical(multi-resolution) model. Added results to scoreboard.
-- Went back to look at coarsening method. New implementation: Small connected components do not get a supernode.
+- ...
 
 ### **General Discussion**
 - …
