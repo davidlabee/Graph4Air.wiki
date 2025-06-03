@@ -41,7 +41,8 @@
 - …
 
 ### **Pieter’s Updates**
-- …
+- First runs with Hierarchical(multi-resolution) model. Added results to scoreboard.
+- Went back to look at coarsening method. New implementation: Small connected components do not get a supernode.
 
 ### **General Discussion**
 - …
