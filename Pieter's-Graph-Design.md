@@ -98,3 +98,6 @@ This means some coarsened segments may combine a **main road and a side alley**,
 - Add a **maximum deviation** from a straight line as a merging constraint
 
 ---
+
+![image](https://github.com/user-attachments/assets/765c34ae-3561-4169-ba67-326790678513)
+
