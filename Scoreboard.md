@@ -13,8 +13,8 @@ Pieter | hierarchical-4  | GCN | 3 | 200  | 5.70 | 8.02 | 0.56 | 32, 0.010, 0.0 
 Pieter | hierarchical-4  | GAT | 3 | 200  | 5.46 | 7.75 | 0.59 | 32, 0.010, 0.0 | 1
 Pieter | hierarchical-8  | GCN | 3 | 200  | 5.73 | 8.07 | 0.55 | 32, 0.010, 0.0 | 1
 Pieter | hierarchical-8  | GAT | 3 | 200  | **5.36** | **7.56** | **0.61** | 32, 0.010, 0.0 | 1
-Pieter | hierarchical-16  | GCN | 3 | 200  | 5.72 | 8.03 | 0.56 | 32, 0.010, 0.0 | 1
-Pieter | hierarchical-16  | GAT | 3 | 200  | 5.79 | 8.12 | 0.55 | 32, 0.010, 0.0 | 1
+Pieter | hierarchical-16  | GCN | 3 | 200  | 5.75 | 8.12 | 0.55 | 32, 0.010, 0.0 | 5
+Pieter | hierarchical-16  | GAT | 3 | 200  | 5.63 | 7.96 | 0.57 | 32, 0.010, 0.0 | 5
 Pieter | hierarchical-32  | GCN | 3 | 200  | 5.86 | 8.25 | 0.54 | 32, 0.010, 0.0 | 5
 Pieter | hierarchical-32  | GAT | 3 | 200  | 6.08 | 8.55 | 0.50 | 32, 0.010, 0.0 | 5
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -29,6 +29,8 @@ Contributor | Graph | Model | Layers | Epochs | MAE | RMSE | R² | Hyperparamete
 Baseline | original 50m  | GCN | 3 | 200 | 4.21 | 5.30 | ... | 64, 0.010, 0.5 | #runs
 Baseline | original 50m  | GAT | 3 | 200 | 3.71 | 4.81 | ... | 64, 0.010, 0.2 | #runs
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Pieter | hierarchical-16  | GCN | 3 | 200  | 4.53 | 5.69 | 0.53 | 32, 0.010, 0.0 | 5
+Pieter | hierarchical-16  | GAT | 3 | 200  | 4.79 | 6.19 | 0.47 | 32, 0.010, 0.0 | 5
 Pieter | hierarchical-32  | GCN | 3 | 200  | 4.50 | 5.62 | 0.51 | 32, 0.010, 0.0 | 5
 Pieter | hierarchical-32  | GAT | 3 | 200  | 5.02 | 6.35 | 0.48 | 32, 0.010, 0.0 | 5
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
