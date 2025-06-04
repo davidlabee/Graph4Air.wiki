@@ -18,8 +18,8 @@ Pieter | hierarchical-16  | GAT | 3 | 200  | 5.63 | 7.96 | 0.57 | 32, 0.010, 0.0
 Pieter | hierarchical-32  | GCN | 3 | 200  | 5.86 | 8.25 | 0.54 | 32, 0.010, 0.0 | 5
 Pieter | hierarchical-32  | GAT | 3 | 200  | 6.08 | 8.55 | 0.50 | 32, 0.010, 0.0 | 5
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Pieter | hierarchical-4  | GCN | 4 | 200  | 5.23 | 7.53 | 0.61 | 128, 0.010, 0.2, 4 | 5
-Pieter | hierarchical-4  | GAT | 4 | 200  | **4.97** | **7.09** | **0.66** | 128, 0.010, 0.0, 4 | 5
+Pieter | hierarchical-4 + tuning | GCN | 4 | 200  | 5.23 | 7.53 | 0.61 | 128, 0.010, 0.2, 4 | 5
+Pieter | hierarchical-4 + tuning | GAT | 4 | 200  | **4.97** | **7.09** | **0.66** | 128, 0.010, 0.0, 4 | 5
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 David  | graph augmentation optimised hyperparameters | GCN | 4 | 200 | 5.59 | 8.04 | 0.58 | 64, | #runs
 David  | graph augmentation optimised hyperparameters | GAT | 4 | 200 | **4.99** | **7.38** | **0.63** | 64 | #runs
