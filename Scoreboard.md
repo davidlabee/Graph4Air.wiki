@@ -4,7 +4,7 @@ This table helps track and compare results between team members for each graph c
 
 ## Comparison to Data-Only (internal validation)
 
-Contributor | Graph | Model | Layers | Epochs | MAE | RMSE | R² | Hyperparameters | #runs
+Contributor | Graph | Model | Layers | Epochs | MAE | RMSE | Pearson R² | Hyperparameters | #runs
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Baseline | original 50m  | GCN | 3 | 200 | 5.74 | 8.13 | ... | 64, 0.010, 0.5 | 1
 Baseline | original 50m  | GAT | 3 | 200 | 5.45 | 7.90 | ... | 64, 0.010, 0.2 | 1
