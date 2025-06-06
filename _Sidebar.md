@@ -17,6 +17,7 @@
   - [[Baseline Model Architecture]]
   - [[Definitive Model Architecture]]
   - [[David's Model hyperparameter tuning]]
+  - [[David's architecture for his scripts]]
 - [[Evaluation & Visualization]]
   - [[Palmes validation]]
 - [[Scoreboard]]
