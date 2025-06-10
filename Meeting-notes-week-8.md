@@ -38,8 +38,6 @@
 
 ## 🗒️ New Meeting Notes
 
-### **David’s Updates**
-- …
 
 ### **Pieter’s Updates**
 - ...
