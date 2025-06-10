@@ -23,8 +23,10 @@ Pieter | hierarchical-4 + tuning | GAT | 4 | 200  | **4.97** | **7.09** | **0.66
 Pieter | hierarchical-8 + tuning | GCN | 4 | 200 | 5.37 | 7.71 | 0.60 | 128, 0.007, 0.35, 4 | 5
 Pieter | hierarchical-8 + tuning | GAT | 5 | 200 | 5.40 | 7.79 | 0.64 | 64, 0.016, 0.1, 5 | 5
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-David  | graph augmentation optimised hyperparameters | GCN | 4 | 200 | 5.59 | 8.04 | 0.58 | 64, | #runs
-David  | graph augmentation optimised hyperparameters | GAT | 4 | 200 | **4.99** | **7.38** | **0.63** | 64 | #runs
+David  | graph augmentation optimised hyperparameters | GCN | 4 | 200 | 5.59 | 8.04 | 0.58 | 64, | 1
+David  | graph augmentation optimised hyperparameters | GAT | 4 | 200 | **4.99** | **7.38** | **0.63** | 64 | 1
+David  | graph augmentation optimised hyperparameters | GCN | 4 | 1000 (500) | 5.248 | 7.632 | 0.619 | 5-fold | 5
+David  | graph augmentation optimised hyperparameters | GAT | 4 | 1000 (350) | **4.908** | **7.2** | **0.661** | 5-fold | 5
 
 
 ## Comparison to Palmes Tubes (external validation)
@@ -48,6 +50,8 @@ Pieter | hierarchical-4 + tuning | GAT | 4 | 200  | 5.02 | 6.72 | 0.48 | 128, 0.
 Pieter | hierarchical-8 + tuning | GCN | 4 | 200 | 4.31 | 5.58 | 0.54 | 128, 0.007, 0.35, 4 | 5
 Pieter | hierarchical-8 + tuning | GAT | 5 | 200 | 4.27 | 5.55 | 0.49 | 64, 0.016, 0.1, 5 | 5
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-David  | graph augmentation optimised hyperparameters | GCN | 4 | 200 | 4.06 | 5.25 | 0.60 | 64, | #runs
-David  | graph augmentation optimised hyperparameters | GAT | 4 | 200 | 4.24 | 5.61 | 0.55 | 64 | #runs
+David  | graph augmentation optimised hyperparameters | GCN | 4 | 200 | 4.06 | 5.25 | 0.60 | 64, | 1
+David  | graph augmentation optimised hyperparameters | GAT | 4 | 200 | 4.24 | 5.61 | 0.55 | 64 | 1
+David  | graph augmentation optimised hyperparameters | GCN | 4 | 1000(500) | 3.95 | 5.28 | 0.56 | 64, | 5
+David  | graph augmentation optimised hyperparameters | GAT | 4 | 1000(350) | 4.41 | 5.98 | 0.52 | 64 | 5
  
