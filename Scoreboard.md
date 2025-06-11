@@ -4,24 +4,19 @@ This table helps track and compare results between team members for each graph c
 
 ## Comparison to Data-Only (internal validation)
 
-Contributor | Graph | Model | Layers | Epochs | MAE | RMSE | Pearson R² | Hyperparameters (hu's, lr, dropout, activ., heads) | #runs
+Contributor | Graph | Model | Layers | Epochs | MAE | RMSE | Pearson R² | Hyperparameters (hu's, lr, dropout, activ.(, heads)) | #runs
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Baseline | original 50m  | GCN | 4 | early stopping | 4.44 | 6.54 | 0.710 | 128, 0.020, 0.4, elu | 10
 Baseline | original 50m  | GAT | 5 | early stopping | 4.09 | 6.24 | 0.739 | 128, 0.012, 0.0, elu, 1 | 10
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Pieter | hierarchical-4  | GCN | 3 | 200  | 5.75 | 8.10 | 0.55 | 32, 0.010, 0.0 | 5
-Pieter | hierarchical-4  | GAT | 3 | 200  | 5.54 | **7.81** | **0.58** | 32, 0.010, 0.0 | 5
-Pieter | hierarchical-8  | GCN | 3 | 200  | 5.72 | 8.07 | 0.56 | 32, 0.010, 0.0 | 5
-Pieter | hierarchical-8  | GAT | 3 | 200  | **5.52** | 7.82 | **0.58** | 32, 0.010, 0.0 | 5
-Pieter | hierarchical-16  | GCN | 3 | 200  | 5.75 | 8.12 | 0.55 | 32, 0.010, 0.0 | 5
-Pieter | hierarchical-16  | GAT | 3 | 200  | 5.63 | 7.96 | 0.57 | 32, 0.010, 0.0 | 5
-Pieter | hierarchical-32  | GCN | 3 | 200  | 5.86 | 8.25 | 0.54 | 32, 0.010, 0.0 | 5
-Pieter | hierarchical-32  | GAT | 3 | 200  | 6.08 | 8.55 | 0.50 | 32, 0.010, 0.0 | 5
--- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Pieter | hierarchical-4 + tuning | GCN | 4 | 200  | 5.23 | 7.53 | 0.61 | 128, 0.010, 0.2, 4 | 5
-Pieter | hierarchical-4 + tuning | GAT | 4 | 200  | **4.97** | **7.09** | **0.66** | 128, 0.010, 0.0, 4 | 5
-Pieter | hierarchical-8 + tuning | GCN | 4 | 200 | 5.37 | 7.71 | 0.60 | 128, 0.007, 0.35, 4 | 5
-Pieter | hierarchical-8 + tuning | GAT | 5 | 200 | 5.40 | 7.79 | 0.64 | 64, 0.016, 0.1, 5 | 5
+Pieter | hierarchical-4  | GCN | 3 | 200  | 5.75 | 8.10 | 0.55 | 32, 0.010, 0.0, relu | 5
+Pieter | hierarchical-4  | GAT | 3 | 200  | 5.54 | 7.81 | 0.58 | 32, 0.010, 0.0, relu, 1 | 5
+Pieter | hierarchical-8  | GCN | 3 | 200  | 5.72 | 8.07 | 0.56 | 32, 0.010, 0.0, relu | 5
+Pieter | hierarchical-8  | GAT | 3 | 200  | 5.52 | 7.82 | 0.58 | 32, 0.010, 0.0, relu, 1 | 5
+Pieter | hierarchical-16  | GCN | 3 | 200  | 5.75 | 8.12 | 0.55 | 32, 0.010, 0.0, relu | 5
+Pieter | hierarchical-16  | GAT | 3 | 200  | 5.63 | 7.96 | 0.57 | 32, 0.010, 0.0, relu, 1 | 5
+Pieter | hierarchical-32  | GCN | 3 | 200  | 5.86 | 8.25 | 0.54 | 32, 0.010, 0.0, relu | 5
+Pieter | hierarchical-32  | GAT | 3 | 200  | 6.08 | 8.55 | 0.50 | 32, 0.010, 0.0, relu, 1 | 5
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 David  | graph augmentation optimised hyperparameters | GCN | 4 | 200 | 5.59 | 8.04 | 0.58 | 64, | 1
 David  | graph augmentation optimised hyperparameters | GAT | 4 | 200 | **4.99** | **7.38** | **0.63** | 64 | 1
