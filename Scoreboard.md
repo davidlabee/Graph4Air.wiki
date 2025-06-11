@@ -4,10 +4,10 @@ This table helps track and compare results between team members for each graph c
 
 ## Comparison to Data-Only (internal validation)
 
-Contributor | Graph | Model | Layers | Epochs | MAE | RMSE | Pearson R² | Hyperparameters | #runs
+Contributor | Graph | Model | Layers | Epochs | MAE | RMSE | Pearson R² | Hyperparameters (hu's, lr, dropout, activ., heads) | #runs
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Baseline | original 50m  | GCN | 3 | 200 | 5.74 | 8.13 | ... | 64, 0.010, 0.5 | 1
-Baseline | original 50m  | GAT | 3 | 200 | 5.45 | 7.90 | ... | 64, 0.010, 0.2 | 1
+Baseline | original 50m  | GCN | 4 | early stopping | 4.44 | 6.54 | 0.710 | 128, 0.020, 0.4, elu | 10
+Baseline | original 50m  | GAT | 5 | early stopping | 4.09 | 6.24 | 0.739 | 128, 0.012, 0.0, elu, 1 | 10
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Pieter | hierarchical-4  | GCN | 3 | 200  | 5.75 | 8.10 | 0.55 | 32, 0.010, 0.0 | 5
 Pieter | hierarchical-4  | GAT | 3 | 200  | 5.54 | **7.81** | **0.58** | 32, 0.010, 0.0 | 5
