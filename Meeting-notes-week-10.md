@@ -1,4 +1,4 @@
-# 🗓️ Meeting Notes – 11 June 2025, 10:00
+# 🗓️ Meeting Notes – 18 June 2025, 10:15
 
 ## 👥 Attendees 
 - David  (online)
