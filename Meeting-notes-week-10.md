@@ -20,7 +20,6 @@ Hereby the **Model optimization and evaluation protocol:**
   - 3-fold cross-validation per trial (fixed folds)
   - Pruning allowed after each fold
   - Train each fold up to 20 epochs
-  - Hyperparameters as in Section 4 (Methodology)
 - **With best hyperparameters, 10 independent runs on remaining 15%:**
   - Report mean ± std over 10 runs
   - Early stopping after 50 epochs without improvement
