@@ -23,7 +23,7 @@
 <img width="354" alt="image" src="https://github.com/user-attachments/assets/3c5ffabb-0320-417f-9291-91289ec0118f" />
 
 - Finished the first 3 chapters of my thesis and created a design for how I want to structure the final chapters:
-Using the following link the thesis can be reviewed (could also send it as an pdf):
+Using the following link the thesis can be reviewed (could also send it as an pdf) (Still have to work on the page structure and not all sources are loaded in correctly yet):
 https://www.overleaf.com/read/hmyssrdkkcjm#eca374
 
 
