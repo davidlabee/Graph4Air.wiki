@@ -12,7 +12,19 @@
 ### **Our Updates** 
 - Pieter created a final workflow which we both ran for all our different graphs
   - By doing this we made sure that we both followed exactly the same steps with the same reasoning behind it
-- 
+
+Hereby the **Model optimization and evaluation protocol:**
+- **Dataset split:** 100% of data  
+- **Hyperparameter tuning on 85%:**
+  - 100 trials (40 “startup” + 60 “normal”)
+  - 3-fold cross-validation per trial (fixed folds)
+  - Pruning allowed after each fold
+  - Train each fold up to 20 epochs
+  - Hyperparameters as in Section 4 (Methodology)
+- **With best hyperparameters, 10 independent runs on remaining 15%:**
+  - Report mean ± std over 10 runs
+  - Early stopping after 50 epochs without improvement
+- **Apply the single best model** (from those 10) _without retraining_ to external validation and mapping  
 
 ### **David’s Updates** 
 - Adjusted the density plots again with the LUR model and mixed effect model predictions as well
