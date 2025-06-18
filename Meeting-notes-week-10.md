@@ -47,6 +47,8 @@ https://www.overleaf.com/read/hmyssrdkkcjm#eca374
 
 ![Density_plots_predictions](https://github.com/user-attachments/assets/84007715-af09-466a-ba85-0a5e3f41b776)
 
+![zoomed_rf_k2](https://github.com/user-attachments/assets/33b8aac8-4f10-4723-b542-3ef860f7585d)
+
  - next steps: receptive field plots.
 
 ---
