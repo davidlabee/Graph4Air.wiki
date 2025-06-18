@@ -14,17 +14,18 @@
   - By doing this we made sure that we both followed exactly the same steps with the same reasoning behind it
 
 Hereby the **Model optimization and evaluation protocol:**
-- **Dataset split:** 100% of data  
-- **Hyperparameter tuning on 85%:**
+- **Hyperparameter tuning on 100% of the labeled data:**
   - 100 trials (40 “startup” + 60 “normal”)
   - 3-fold cross-validation per trial (fixed folds)
   - Pruning allowed after each fold
   - Train each fold up to 20 epochs
-- **With best hyperparameters, 10 independent runs on remaining 15%:**
-  - Report mean ± std over 10 runs
-  - Early stopping after 50 epochs without improvement
-- **Apply the single best model** (from those 10) _without retraining_ to external validation and mapping  
-
+- **With best hyperparameters, 10-fold cross validation, also on 100% of the labeled data:**
+  - Report mean ± std
+  - Early stopping after 50 epochs without improvement with a maximum of 2500 epochs
+- **Final model training:**
+  - Retrain the model once more on 100% of the labeled data.
+  - Using the best hyperparameters found in tuning.
+  - Early stopping after 50 epochs without improvement with a maximum of 2500 epochs
 ### **David’s Updates** 
 - Adjusted the density plots again with the LUR model and mixed effect model predictions as well
 ![image](https://github.com/user-attachments/assets/4b134e68-91f4-48c3-8abb-155eb5328f3c)
