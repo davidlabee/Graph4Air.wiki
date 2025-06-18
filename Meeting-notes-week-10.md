@@ -20,12 +20,14 @@ Hereby the **Model optimization and evaluation protocol:**
   - Pruning allowed after each fold
   - Train each fold up to 20 epochs
 - **With best hyperparameters, 10-fold cross validation, also on 100% of the labeled data:**
-  - Report mean ± std
+  - Report mean ± std (internal validation)
   - Early stopping after 50 epochs without improvement with a maximum of 2500 epochs
 - **Final model training:**
   - Retrain the model once more on 100% of the labeled data.
   - Using the best hyperparameters found in tuning.
   - Early stopping after 50 epochs without improvement with a maximum of 2500 epochs
+  - Predicts once for all labeled and unlabeled segments. 
+  - Predictions are used for external validation and map visualization
 ### **David’s Updates** 
 - Adjusted the density plots again with the LUR model and mixed effect model predictions as well
 ![image](https://github.com/user-attachments/assets/4b134e68-91f4-48c3-8abb-155eb5328f3c)
