@@ -45,6 +45,8 @@ https://www.overleaf.com/read/hmyssrdkkcjm#eca374
 
 ![Attention Weights Plot](https://github.com/user-attachments/assets/8b984979-65b3-4c85-834f-3b9b7b2459ed)
 
+![image](https://github.com/user-attachments/assets/8e84cc39-6c60-43ac-81b9-9ee7841edb33)
+
 ![Density_plots_predictions](https://github.com/user-attachments/assets/84007715-af09-466a-ba85-0a5e3f41b776)
 
 ![zoomed_rf_k2](https://github.com/user-attachments/assets/33b8aac8-4f10-4723-b542-3ef860f7585d)
