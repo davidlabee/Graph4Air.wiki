@@ -42,7 +42,12 @@ https://www.overleaf.com/read/hmyssrdkkcjm#eca374
 
 
 ### **Pieter’s Updates**
-- …
+
+![Attention Weights Plot](https://github.com/user-attachments/assets/8b984979-65b3-4c85-834f-3b9b7b2459ed)
+
+![Density_plots_predictions](https://github.com/user-attachments/assets/84007715-af09-466a-ba85-0a5e3f41b776)
+
+ - next steps: receptive field plots.
 
 ---
 
@@ -52,12 +57,7 @@ https://www.overleaf.com/read/hmyssrdkkcjm#eca374
 - …
 
 ### **Pieter’s Updates**
-
-![Attention Weights Plot](https://github.com/user-attachments/assets/8b984979-65b3-4c85-834f-3b9b7b2459ed)
-
-![Density_plots_predictions](https://github.com/user-attachments/assets/84007715-af09-466a-ba85-0a5e3f41b776)
-
-next steps: receptive field plots.
+-
 
 ### **General Discussion**
 - …
